@@ -1,0 +1,17 @@
+.word {
+  font-family: Impact, sans-serif;
+  font-size: 42px;
+  color: white;
+  -webkit-text-stroke: 2px black;
+  text-shadow: 2px 2px 4px black;
+  background: none;
+}
+
+/* Kill highlighting completely */
+.word-being-narrated,
+.word-not-narrated-yet,
+.word-already-narrated {
+  color: white;
+  -webkit-text-stroke: 2px black;
+  text-shadow: 2px 2px 4px black;
+}

@@ -1,0 +1,146 @@
+{
+    "clip_id": "how_to_go_viral_prep_takes",
+    "overall_context": "Indoor setting with soft overhead lighting, plain white wall background. The subject is a young male with curly hair and a short beard, wearing a black 'ANOMALY' graphic hoodie. The camera is positioned at a slightly low angle on a stable mount.",
+    "segments": [
+        {
+            "start": "00:00.000",
+            "end": "00:03.400",
+            "scene_description": "Subject preparing for the first take.",
+            "visual_action": "Subject rubs his hands together, adjusts his seating posture, and claps his hands softly once while looking directly into the lens.",
+            "content_type": "physical reset",
+            "eye_behavior": "Locked onto lens with a brief blink and a slight glance down at hands during the clap.",
+            "distance_from_camera": "Medium close-up",
+            "emotion_on_face": "Focused and neutral with a slight hint of a smile.",
+            "technical_notes": {
+                "focus_state": "Crisp on subject's face",
+                "camera_feel": "Stable tripod",
+                "composition": "Centered, subject fills the middle third of the frame."
+            },
+            "performance": {
+                "vocal_prep": "Silent preparation, sharp focus at 00:03.1",
+                "energy_and_tone": "Calm, preparatory energy.",
+                "transcript_summary": "N/A"
+            }
+        },
+        {
+            "start": "00:03.400",
+            "end": "00:05.800",
+            "scene_description": "First take of the hook.",
+            "visual_action": "Subject speaks clearly while gesturing by clasping his hands together and then releasing them towards the camera.",
+            "content_type": "talking head",
+            "eye_behavior": "Piercing direct eye contact.",
+            "distance_from_camera": "Medium close-up",
+            "emotion_on_face": "Serious and instructional.",
+            "technical_notes": {
+                "focus_state": "Sharp",
+                "camera_feel": "Stable",
+                "composition": "Centered"
+            },
+            "performance": {
+                "vocal_prep": "First word begins at 00:03.5",
+                "energy_and_tone": "Moderate energy, clear articulation.",
+                "transcript_summary": "How to make your video go viral."
+            }
+        },
+        {
+            "start": "00:05.800",
+            "end": "00:07.900",
+            "scene_description": "Brief pause between takes.",
+            "visual_action": "Subject looks down, resets his hand position, and takes a short breath.",
+            "content_type": "physical reset",
+            "eye_behavior": "Looking down at his lap/hands.",
+            "distance_from_camera": "Medium close-up",
+            "emotion_on_face": "Contemplative, slightly critical.",
+            "technical_notes": {
+                "focus_state": "Crisp",
+                "camera_feel": "Stable",
+                "composition": "Centered"
+            },
+            "performance": {
+                "vocal_prep": "N/A",
+                "energy_and_tone": "Low energy, internal processing.",
+                "transcript_summary": "N/A"
+            }
+        },
+        {
+            "start": "00:07.900",
+            "end": "00:11.700",
+            "scene_description": "Second take of the hook.",
+            "visual_action": "Subject restarts the sentence, stuttering slightly on the first 'How to' before completing the line with a hand gesture pointing at the camera.",
+            "content_type": "talking head",
+            "eye_behavior": "Locked onto lens.",
+            "distance_from_camera": "Medium close-up",
+            "emotion_on_face": "Intense and determined.",
+            "technical_notes": {
+                "focus_state": "Sharp",
+                "camera_feel": "Stable",
+                "composition": "Centered"
+            },
+            "performance": {
+                "vocal_prep": "Restart at 00:08.5 after a minor vocal stumble.",
+                "energy_and_tone": "Increased intensity compared to first take.",
+                "transcript_summary": "How to... how to make your video go viral."
+            }
+        },
+        {
+            "start": "00:11.700",
+            "end": "00:14.200",
+            "scene_description": "Candid self-correction.",
+            "visual_action": "Subject shakes his head slightly, looks away from the camera, and speaks to himself/the viewer about needing another take.",
+            "content_type": "candid reaction",
+            "eye_behavior": "Darting away from lens, looking down and to the side.",
+            "distance_from_camera": "Medium close-up",
+            "emotion_on_face": "Slight frustration, perfectionist.",
+            "technical_notes": {
+                "focus_state": "Sharp",
+                "camera_feel": "Stable",
+                "composition": "Centered"
+            },
+            "performance": {
+                "vocal_prep": "Spoken naturally.",
+                "energy_and_tone": "Conversational and slightly annoyed with himself.",
+                "transcript_summary": "No, no, let's do another take."
+            }
+        },
+        {
+            "start": "00:14.200",
+            "end": "00:18.200",
+            "scene_description": "Third and final take of the hook.",
+            "visual_action": "Subject claps his hands, rubs them quickly, then delivers the line with a single finger pointed directly at the lens for emphasis.",
+            "content_type": "talking head",
+            "eye_behavior": "Very intense direct eye contact, unblinking.",
+            "distance_from_camera": "Medium close-up",
+            "emotion_on_face": "Confident and authoritative.",
+            "technical_notes": {
+                "focus_state": "Crisp on eyes",
+                "camera_feel": "Stable",
+                "composition": "Centered"
+            },
+            "performance": {
+                "vocal_prep": "Sharp delivery begins at 00:15.5",
+                "energy_and_tone": "High-octane, punchy delivery.",
+                "transcript_summary": "How to make your video go viral!"
+            }
+        },
+        {
+            "start": "00:18.200",
+            "end": "00:20.120",
+            "scene_description": "Closing of the clip.",
+            "visual_action": "Subject holds the intense gaze for a fraction of a second, then softens his expression and reaches forward to stop the recording.",
+            "content_type": "physical reset",
+            "eye_behavior": "Breaks eye contact to look at the camera controls.",
+            "distance_from_camera": "Closing distance as he reaches for the lens.",
+            "emotion_on_face": "Relaxed and neutral.",
+            "technical_notes": {
+                "focus_state": "Subject goes slightly out of focus as he moves closer.",
+                "camera_feel": "Slight shake as he touches the device.",
+                "composition": "Framing becomes dominated by subject's shoulder/arm."
+            },
+            "performance": {
+                "vocal_prep": "N/A",
+                "energy_and_tone": "Quiet, ending energy.",
+                "transcript_summary": "N/A"
+            }
+        }
+    ]
+}

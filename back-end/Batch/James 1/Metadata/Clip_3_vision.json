@@ -1,0 +1,66 @@
+{
+    "clip_id": "burger_chef_response",
+    "overall_context": "Natural indoor lighting against a white brick wall. The subject is a middle-aged man with a shaved head, gray beard, and extensive tattoos, wearing a professional black chef's jacket. The acoustics have a slight room echo with audible off-camera dialogue.",
+    "segments": [
+        {
+            "start": "00:00.000",
+            "end": "00:27.400",
+            "scene_description": "The chef sits against a white brick wall, listening to an off-camera director providing prompts.",
+            "visual_action": "Subject sits with hands clasped, nodding occasionally and looking down as he processes instructions. He shifts his weight slightly and adjusts his posture before looking toward the lens to begin.",
+            "content_type": "physical reset / prep",
+            "eye_behavior": "Eyes primarily directed off-camera left toward the speaker; occasional glances down at his lap; brief momentary looks at the lens.",
+            "distance_from_camera": "Medium shot",
+            "emotion_on_face": "Composed and attentive, showing a mix of patience and readiness.",
+            "technical_notes": {
+                "focus_state": "Crisp on subject",
+                "camera_feel": "Steady vertical handheld",
+                "composition": "Centered with significant headroom"
+            },
+            "performance": {
+                "vocal_prep": "Quietly acknowledges instructions with small verbal cues.",
+                "energy_and_tone": "Low-energy, receptive state.",
+                "transcript_summary": "An off-camera voice advises the chef to address 'haters' regarding burger prices and to compare his product to the general market."
+            }
+        },
+        {
+            "start": "00:27.400",
+            "end": "01:02.800",
+            "scene_description": "The chef addresses the camera directly to deliver his message.",
+            "visual_action": "He leans forward, using hand gestures to emphasize points. He maintains a steady posture while speaking directly to the viewer.",
+            "content_type": "talking head",
+            "eye_behavior": "Locked onto lens with direct, steady eye contact.",
+            "distance_from_camera": "Medium-close shot",
+            "emotion_on_face": "Sincere, confident, and slightly defiant but respectful.",
+            "technical_notes": {
+                "focus_state": "Sharp on facial features",
+                "camera_feel": "Minor handheld jitters adding to the raw feel",
+                "composition": "Centered portrait framing"
+            },
+            "performance": {
+                "vocal_prep": "Begins speaking immediately after a small breath at 00:27.4.",
+                "energy_and_tone": "Authentic and firm delivery; professional yet street-smart tone.",
+                "transcript_summary": "He refuses to compare his burgers to others. He states his burger is fresh and honest, and while he acknowledges the haters, his final philosophy is 'live and let live.'"
+            }
+        },
+        {
+            "start": "01:02.800",
+            "end": "01:25.266",
+            "scene_description": "The camera pans down to the chef's feet as he reveals his socks.",
+            "visual_action": "The subject lifts his pant legs to show off orange socks with a burger print. He points to them and laughs while joking with the camera crew.",
+            "content_type": "candid reaction / b-roll",
+            "eye_behavior": "Looking down at his feet, then glancing back up with a smile.",
+            "distance_from_camera": "Close-up on socks, moving back to a medium-wide shot.",
+            "emotion_on_face": "Playful and jovial.",
+            "technical_notes": {
+                "focus_state": "Follows the movement down to the feet; remains clear.",
+                "camera_feel": "Dynamic pan down and up.",
+                "composition": "Focuses on the detail of the socks before returning to the subject's full form."
+            },
+            "performance": {
+                "vocal_prep": "Laughter precedes the final joke.",
+                "energy_and_tone": "High energy, humorous, and lighthearted.",
+                "transcript_summary": "He jokingly reveals his burger-themed socks and claims he has to charge 15 euros for a burger just to afford his footwear."
+            }
+        }
+    ]
+}

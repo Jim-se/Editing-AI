@@ -1,0 +1,52 @@
+{
+  "video_sequence": [
+    {
+      "clip_id": "Clip_1",
+      "start": 0.0,
+      "end": 1.94,
+      "reasoning": "High-energy hook that immediately identifies the topic. The linguistic slip on 'πανεπιστωτικό' is used as a comedic beat with a sound effect to build rapport through authenticity."
+    },
+    {
+      "clip_id": "Clip_2",
+      "start": 0.0,
+      "end": 1.12,
+      "reasoning": "Starts the explanation clearly. Cut right before the stutter 'για για' to maintain pace."
+    },
+    {
+      "clip_id": "Clip_2",
+      "start": 1.68,
+      "end": 4.0,
+      "reasoning": "Resume after the stutter to deliver the core value: that energy is the key to video performance."
+    }
+  ],
+  "audio_overlays": [
+    {
+      "sfx_id": "Background_Music.mp3",
+      "play_at": 0.0,
+      "music_start": 0.0,
+      "duration": 1.2,
+      "volume": 0.7,
+      "reasoning": "Intro music set louder as requested to establish the vibe."
+    },
+    {
+      "sfx_id": "Boom.mp3",
+      "time_in_final_edit": 1.2,
+      "volume": 0.9,
+      "reasoning": "Timed exactly with the word 'πανεπιστωτικό' to highlight the funny linguistic fail."
+    },
+    {
+      "sfx_id": "Background_Music.mp3",
+      "play_at": 1.94,
+      "music_start": 1.2,
+      "duration": 3.44,
+      "volume": 0.7,
+      "reasoning": "Resuming music after the fail segment ends to maintain energy for the payoff."
+    }
+  ],
+  "reasoning behind the edit as a whole": "The edit turns a short, energetic tip into a punchy social media clip. We lean into the creator's natural delivery by treating the linguistic slip as a comedic 'fail' moment using the Boom SFX, which increases engagement. A jump cut is used in the second clip to remove a stutter, ensuring the final advice regarding 'energy' is delivered without dragging.",
+  "script": [
+    "πως να κάνεις το βίντεο να πανεπιστωτικό...",
+    "Το καλύτερο πράγμα",
+    "για το βίντεο να πηγαίνει βαρύ είναι να πολλή ενέργεια"
+  ]
+}

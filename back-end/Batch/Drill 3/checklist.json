@@ -1,0 +1,10 @@
+{
+    "project_name": "Drill 3",
+    "steps": {
+        "transcribe": "done",
+        "video_analyzed": "done",
+        "manifest_built": "done",
+        "classified": "done",
+        "edited": "done"
+    }
+}

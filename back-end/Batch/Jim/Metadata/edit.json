@@ -1,0 +1,64 @@
+{
+  "video_sequence": [
+    {
+      "clip_id": "Clip_1",
+      "start": 14.738,
+      "end": 16.622,
+      "reasoning": "Selected the third take of the hook because it has the highest energy, crisp delivery, and an intense direct eye contact that sets a confident tone for a viral-style video. Avoided earlier stuttered takes and candid frustrations."
+    },
+    {
+      "clip_id": "Clip_2",
+      "start": 19.238,
+      "end": 23.938,
+      "reasoning": "Chose the final take of this sequence for the phrase 'big energy', which matches the tip's content better than previous 'lot of energy' takes. The delivery is punchy and emphatic."
+    },
+    {
+      "clip_id": "Clip_3",
+      "start": 40.006,
+      "end": 43.65,
+      "reasoning": "Used the final 'safety' take here. It is grammatically clean, avoids the repetitive 'strong strong hook' mistake from previous takes, and maintains the fast-paced, high-confidence flow."
+    },
+    {
+      "clip_id": "Clip_4",
+      "start": 32.762,
+      "end": 37.302,
+      "reasoning": "This take was selected because the addition of 'actually like it' adds persuasive emphasis. It also flows perfectly into the next segment about double-tapping."
+    },
+    {
+      "clip_id": "Clip_4",
+      "start": 40.9,
+      "end": 43.522,
+      "reasoning": "This short, high-energy segment serves as a punchy clarification to the previous tip. It connects directly to the call to action while maintaining viewer engagement."
+    },
+    {
+      "clip_id": "Clip_4",
+      "start": 95.466,
+      "end": 100.44,
+      "reasoning": "Bypassed the extended resets, false starts, and candid cursing to use this final CTA. It is direct, polite, and clearly delivered to cleanly end the video."
+    }
+  ],
+  "audio_overlays": [
+    {
+      "sfx_id": "Background_Music.mp3",
+      "play_at": 0.0,
+      "music_start": 0.0,
+      "duration": 22.5,
+      "volume": 0.8,
+      "reasoning": "Played for the entire duration of the video to give it a driving, upbeat feel. The volume is set to 0.8 (louder) to ensure it is not too quiet and matches the subject's high energy, as requested in the SFX instructions."
+    }
+  ],
+  "reasoning behind the edit as a whole": [
+    "The primary goal of this edit was to maintain an authoritative, high-energy pace suitable for short-form viral content.",
+    "All candid moments, expressions of frustration, and physical resets were strictly discarded to keep the final output professional and engaging.",
+    "The best takes were selected based on verbal punchiness and eye contact, ensuring the subject holds the viewer's attention from the hook to the final CTA.",
+    "Background music was added to play continuously at a higher volume to elevate the overall production value and complement the subject's 'big energy'."
+  ],
+  "script": [
+    "next segment-> \"How to make your video go viral?\"",
+    "next segment-> \"The best thing you gotta do for your video to go viral is have big energy.\"",
+    "next segment-> \"Now for your video to go viral, what you have to do is use a strong hook.\"",
+    "next segment-> \"Now the third thing you gotta do for your video to go viral is make people actually like it.\"",
+    "next segment-> \"And by liking, I mean double tap it.\"",
+    "next segment-> \"If you found this video helpful, please like it.\""
+  ]
+}

@@ -1,0 +1,8 @@
+{
+  "name": "NovaEdit AI - Professional Video Orchestration",
+  "description": "A high-end, dark-themed video editing platform that allows users to batch-process raw clips into polished videos using AI-driven tone and pace analysis.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}

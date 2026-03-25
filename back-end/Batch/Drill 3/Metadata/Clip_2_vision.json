@@ -1,0 +1,48 @@
+[
+    {
+        "clip_id": "video_analysis_001",
+        "overall_context": "The video features a young man with curly hair in a room with white walls and a white door. He is wearing a black 'EUPHORIA' hoodie. The lighting is bright and overhead, creating slightly flat tones. The room's acoustics seem slightly hollow.",
+        "segments": [
+            {
+                "start": "00:00.000",
+                "end": "00:01.000",
+                "scene_description": "The subject is mid-speech, appearing slightly out of breath or finishing a heavy thought.",
+                "visual_action": "Subject is gesturing with his hands, palms slightly open, while speaking. He blinks naturally and adjusts his weight slightly forward.",
+                "content_type": "talking head",
+                "eye_behavior": "Direct eye contact with the lens, though slightly searching as he speaks.",
+                "distance_from_camera": "Medium close-up",
+                "emotion_on_face": "Casual and informative, showing moderate engagement.",
+                "technical_notes": {
+                    "focus_state": "Soft focus; the image quality is somewhat grainy or low-resolution.",
+                    "camera_feel": "Slight handheld jitter, likely recorded on a mobile device.",
+                    "composition": "Centered framing with significant headroom; the door in the background is slightly off-center."
+                },
+                "performance": {
+                    "vocal_prep": "Continuous speech; first word captured is in the middle of a sentence.",
+                    "energy_and_tone": "Conversational energy, informational tone.",
+                    "transcript_summary": "...what you can do for your video to go viral..."
+                }
+            },
+            {
+                "start": "00:01.000",
+                "end": "00:04.000",
+                "scene_description": "The subject emphasizes his point about having 'energy' by increasing his hand gestures.",
+                "visual_action": "Subject makes a 'shrugging' or 'wide' gesture with both hands to emphasize the concept of energy. He purses his lips slightly as he finishes the sentence.",
+                "content_type": "talking head",
+                "eye_behavior": "Locked onto lens to maintain a direct connection with the viewer.",
+                "distance_from_camera": "Medium close-up",
+                "emotion_on_face": "Encouraging and enthusiastic.",
+                "technical_notes": {
+                    "focus_state": "Slightly blurry during hand movement due to motion blur and low shutter speed.",
+                    "camera_feel": "Handheld, minor adjustments in angle.",
+                    "composition": "Subject remains centered, maintaining the same framing."
+                },
+                "performance": {
+                    "vocal_prep": "No pause; fluid delivery of the main point.",
+                    "energy_and_tone": "Higher energy at the end of the clip to match the 'viral' advice.",
+                    "transcript_summary": "...is have a lot of energy."
+                }
+            }
+        ]
+    }
+]

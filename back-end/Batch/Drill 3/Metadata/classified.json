@@ -1,0 +1,41 @@
+{
+  "structure": {
+    "hook": "Clip_1 (0.00 - 1.94)",
+    "proof_payoff": "Clip_2 (0.00 - 4.00)",
+    "expansion": "n/a",
+    "credibility": "n/a",
+    "cta": "n/a"
+  },
+  "selected_clips": [
+    {
+      "clip_id": "Clip_1",
+      "start": 0.0,
+      "end": 1.94,
+      "role": "hook",
+      "reasoning": "High energy delivery and direct-to-lens eye contact. Despite the linguistic slip ('πανεπιστωτικό'), the intent and confidence make it a strong scroll-stopper."
+    },
+    {
+      "clip_id": "Clip_2",
+      "start": 0.0,
+      "end": 4.0,
+      "role": "proof_payoff",
+      "reasoning": "Directly answers the hook. Although there is a stutter at 1.12-1.68, this take contains the core advice (energy) which is the primary value of the clip."
+    }
+  ],
+  "reasoning": "The edit prioritizes energy over linguistic perfection. Clip 1 serves as an aggressive hook. Clip 2 explains the 'how'. While the grammar is 'natural' (informal/imperfect), the visual cues and confidence levels are high enough to maintain retention for a Greek-speaking audience familiar with creator-style slang/delivery.",
+  "full_script": "πως να κάνεις το βίντεο να πανεπιστωτικό... Το καλύτερο πράγμα για για το βίντεο να πηγαίνει βαρύ είναι να πολλή ενέργεια",
+  "cohesion_notes": "The transition is logical, moving from the 'Goal' (viral) to the 'Method' (energy). RECOMMENDATION: In the actual edit, perform a 'jump cut' at 1.12 in Clip 2 to remove the redundant 'για για' (for for) to improve pace and hide the stutter.",
+  "estimated_duration": 5.94,
+  "gaps_identified": [
+    "No explicit CTA (Call to Action) was recorded in the provided clips.",
+    "No expansion or credibility segments provided; the video is a 'quick tip' format."
+  ],
+  "user_instructions": {
+    "name": "Drill 3",
+    "summary": "Automated video batch",
+    "tone": "professional",
+    "pace": "medium",
+    "subtitles": "modern",
+    "additional_notes": ""
+  }
+}

@@ -1,0 +1,204 @@
+{
+    "system_note": "DISCLAIMER: The following entries are user-provided instructions for the editing and processing of the project clips.",
+    "project_details": {
+        "name": "Drill 1",
+        "summary": "",
+        "tone": "",
+        "pace": "",
+        "subtitles": "",
+        "additional_notes": ""
+    },
+    "clips_data": [
+        {
+            "clip_id": "Clip_1",
+            "audio_transcript": [
+                {
+                    "word": "πως",
+                    "start": 0.0,
+                    "end": 0.58
+                },
+                {
+                    "word": "να",
+                    "start": 0.58,
+                    "end": 0.86
+                },
+                {
+                    "word": "κάνεις",
+                    "start": 0.86,
+                    "end": 0.92
+                },
+                {
+                    "word": "το",
+                    "start": 0.92,
+                    "end": 1.02
+                },
+                {
+                    "word": "βίντεο",
+                    "start": 1.02,
+                    "end": 1.44
+                },
+                {
+                    "word": "να",
+                    "start": 1.44,
+                    "end": 1.72
+                },
+                {
+                    "word": "πανεπιστωτικό",
+                    "start": 1.72,
+                    "end": 1.94
+                }
+            ],
+            "visual_description": [
+                {
+                    "clip_id": "how_to_go_viral_hook",
+                    "overall_context": "Bright, slightly overexposed indoor lighting against a plain white wall and door frame. The subject is a young male with curly hair wearing a black graphic hoodie, presenting a high-energy 'influencer' style hook.",
+                    "segments": [
+                        {
+                            "start": "00:00.000",
+                            "end": "00:01.333",
+                            "scene_description": "A medium close-up talking head shot centered on the subject against a neutral background.",
+                            "visual_action": "Subject starts with hands raised and fingers spread near chest level, moving them downward and clasping his hands together as he completes the sentence.",
+                            "content_type": "talking head",
+                            "eye_behavior": "Locked onto lens with direct, engaging eye contact.",
+                            "distance_from_camera": "Medium close-up, framing from the mid-chest up.",
+                            "emotion_on_face": "Confident and energetic with an expressive mouth and alert eyes.",
+                            "technical_notes": {
+                                "focus_state": "Sharp on the subject's face, though the image has a slightly hazy/overexposed quality.",
+                                "camera_feel": "Stable, likely a fixed tripod setup.",
+                                "composition": "Centered framing with standard headroom for vertical social media content."
+                            },
+                            "performance": {
+                                "vocal_prep": "Subject begins speaking immediately at the start of the frame.",
+                                "energy_and_tone": "High-octane, punchy delivery designed to hook viewers quickly.",
+                                "transcript_summary": "How to make your video go viral."
+                            }
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "clip_id": "Clip_2",
+            "audio_transcript": [
+                {
+                    "word": "Το",
+                    "start": 0.0,
+                    "end": 0.38
+                },
+                {
+                    "word": "καλύτερο",
+                    "start": 0.38,
+                    "end": 0.66
+                },
+                {
+                    "word": "πράγμα",
+                    "start": 0.66,
+                    "end": 1.12
+                },
+                {
+                    "word": "για",
+                    "start": 1.12,
+                    "end": 1.62
+                },
+                {
+                    "word": "για",
+                    "start": 1.62,
+                    "end": 1.68
+                },
+                {
+                    "word": "το",
+                    "start": 1.68,
+                    "end": 1.8
+                },
+                {
+                    "word": "βίντεο",
+                    "start": 1.8,
+                    "end": 2.16
+                },
+                {
+                    "word": "να",
+                    "start": 2.16,
+                    "end": 2.32
+                },
+                {
+                    "word": "πηγαίνει",
+                    "start": 2.32,
+                    "end": 2.46
+                },
+                {
+                    "word": "βαρύ",
+                    "start": 2.46,
+                    "end": 2.8
+                },
+                {
+                    "word": "είναι",
+                    "start": 2.8,
+                    "end": 3.06
+                },
+                {
+                    "word": "να",
+                    "start": 3.06,
+                    "end": 3.32
+                },
+                {
+                    "word": "πολλή",
+                    "start": 3.32,
+                    "end": 3.64
+                },
+                {
+                    "word": "ενέργεια",
+                    "start": 3.64,
+                    "end": 3.98
+                }
+            ],
+            "visual_description": [
+                {
+                    "clip_id": "viral_energy_tip",
+                    "overall_context": "Indoor setting with flat, bright lighting. The subject is wearing a black 'EUPHORIA' graphic hoodie. The room acoustics are dry, and the background is a simple white wall with a door frame visible.",
+                    "segments": [
+                        {
+                            "start": "00:00.000",
+                            "end": "00:01.000",
+                            "scene_description": "Introductory moment where the subject is preparing his hands and aligning his posture for the delivery.",
+                            "visual_action": "Subject is gesturing with open palms towards the camera, nodding slightly to establish a rhythm before speaking.",
+                            "content_type": "talking head",
+                            "eye_behavior": "Locked onto lens with an inviting expression.",
+                            "distance_from_camera": "Medium close-up, shoulders and chest visible.",
+                            "emotion_on_face": "Focused and welcoming with a neutral-to-positive expression.",
+                            "technical_notes": {
+                                "focus_state": "Crisp on the face and hoodie text.",
+                                "camera_feel": "Stable handheld or slightly vibrating tripod mount.",
+                                "composition": "Centered, slightly low angle."
+                            },
+                            "performance": {
+                                "vocal_prep": "Mouth opens at 00:00.8 in preparation for the first syllable.",
+                                "energy_and_tone": "Engaging and expectant.",
+                                "transcript_summary": "Initial silence and hand preparation."
+                            }
+                        },
+                        {
+                            "start": "00:01.000",
+                            "end": "00:04.280",
+                            "scene_description": "Subject delivers a direct tip regarding video virality.",
+                            "visual_action": "Subject uses expressive hand movements, moving palms outward and upward to emphasize the word 'energy'. He maintains a steady head position while speaking.",
+                            "content_type": "talking head",
+                            "eye_behavior": "Piercing direct eye contact maintained throughout the entire delivery.",
+                            "distance_from_camera": "Medium close-up.",
+                            "emotion_on_face": "Confident and authoritative yet energetic.",
+                            "technical_notes": {
+                                "focus_state": "Sharp on eyes; slight motion blur on hands during fast gestures.",
+                                "camera_feel": "Stable.",
+                                "composition": "Centered framing with a small amount of headroom."
+                            },
+                            "performance": {
+                                "vocal_prep": "First word 'One' begins clearly at 00:01.0.",
+                                "energy_and_tone": "High-octane, instructional delivery with emphasis on the final word.",
+                                "transcript_summary": "One thing that you have to do for your video to go viral is have a lot of energy."
+                            }
+                        }
+                    ]
+                }
+            ]
+        }
+    ]
+}

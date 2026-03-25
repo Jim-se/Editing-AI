@@ -1,0 +1,66 @@
+{
+    "clip_id": "chef_burger_take_comparison",
+    "overall_context": "Indoor setting with white brick wallpaper. A man in a professional black chef's jacket and grey apron is seated at a light wood table. Lighting is bright and even, likely a ring light or natural daylight from the front. The camera is in vertical orientation.",
+    "segments": [
+        {
+            "start": "00:00.000",
+            "end": "00:06.733",
+            "scene_description": "First take of a promotional clip for a burger.",
+            "visual_action": "Subject speaks directly to the camera, pauses, gestures with his left hand as he realizes he's not happy with the delivery, and looks away to reset.",
+            "content_type": "blooper/physical reset",
+            "eye_behavior": "Direct eye contact initially, then shifts down and to the side during the self-critique.",
+            "distance_from_camera": "Medium shot, waist-up.",
+            "emotion_on_face": "Professional focus followed by mild dissatisfaction and casual dismissal.",
+            "technical_notes": {
+                "focus_state": "Sharp on subject's face",
+                "camera_feel": "Stable vertical tripod",
+                "composition": "Centered, subject filling the vertical frame"
+            },
+            "performance": {
+                "vocal_prep": "Speaks immediately at 00:00.0, breaks character at 00:04.2",
+                "energy_and_tone": "Conversational but slightly hesitant delivery.",
+                "transcript_summary": "Discusses a 4.5 euro burger price, then tells the person off-camera he wants to do it better."
+            }
+        },
+        {
+            "start": "00:06.733",
+            "end": "00:15.200",
+            "scene_description": "Second attempt at the intro line.",
+            "visual_action": "Subject adjusts his posture, looks down to gather thoughts, then attempts the line again. He stops mid-sentence, sighs deeply, and shuts his eyes in frustration.",
+            "content_type": "physical reset",
+            "eye_behavior": "Looking down at the table, then locked on lens, then eyes closed in a frustrated sigh.",
+            "distance_from_camera": "Medium shot.",
+            "emotion_on_face": "Determined, then visibly annoyed with himself.",
+            "technical_notes": {
+                "focus_state": "Crisp focus",
+                "camera_feel": "Fixed tripod",
+                "composition": "Centered"
+            },
+            "performance": {
+                "vocal_prep": "Mouth opens for breath at 00:08.3, first word at 00:08.6",
+                "energy_and_tone": "More forceful delivery that peters out into a frustrated exhale.",
+                "transcript_summary": "Starts the line about the 4.5 euro burger again but flubs the ending."
+            }
+        },
+        {
+            "start": "00:15.200",
+            "end": "00:18.000",
+            "scene_description": "Third and successful take with a transition movement.",
+            "visual_action": "Subject delivers a quick, punchy line and immediately leans forward toward the lens, intending to cut to the next scene.",
+            "content_type": "talking head / transition",
+            "eye_behavior": "Piercing direct eye contact throughout the line.",
+            "distance_from_camera": "Moves from medium to close-up as he leans in.",
+            "emotion_on_face": "Confident and inviting.",
+            "technical_notes": {
+                "focus_state": "Sharp until the very end when he moves past the focal plane",
+                "camera_feel": "Stable tripod",
+                "composition": "Centered, shifting to extreme close-up"
+            },
+            "performance": {
+                "vocal_prep": "Quick inhale at 01:15.3, starts speaking at 01:15.5",
+                "energy_and_tone": "High-energy, authoritative, and direct.",
+                "transcript_summary": "Says, 'Let's go show you what it has inside, my friend.'"
+            }
+        }
+    ]
+}

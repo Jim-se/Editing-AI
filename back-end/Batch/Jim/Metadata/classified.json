@@ -1,0 +1,1261 @@
+{
+  "classification": [
+    {
+      "clip_id": "Clip_1",
+      "message_summary": "Hook: How to make your video go viral",
+      "segments": [
+        {
+          "segment_index": 0,
+          "type": "physical_reset",
+          "start": 0.0,
+          "end": 3.66,
+          "summary": "Subject rubs hands, claps, and prepares."
+        },
+        {
+          "segment_index": 1,
+          "type": "usable_take",
+          "start": 3.66,
+          "end": 5.72,
+          "transcript": "How to make your video go viral?",
+          "grammar": "good",
+          "flow": "smooth",
+          "confidence": "medium",
+          "energy": "medium",
+          "completeness": "full_line",
+          "issues": [],
+          "director_note_addressed": null
+        },
+        {
+          "segment_index": 2,
+          "type": "physical_reset",
+          "start": 5.72,
+          "end": 7.72,
+          "summary": "Brief pause between takes."
+        },
+        {
+          "segment_index": 3,
+          "type": "usable_take",
+          "start": 7.72,
+          "end": 11.56,
+          "transcript": "How to... how to make your video go viral?",
+          "grammar": "acceptable",
+          "flow": "minor_hesitation",
+          "confidence": "medium",
+          "energy": "medium",
+          "completeness": "full_line",
+          "issues": [
+            "Stutter/restart on first phrase"
+          ],
+          "director_note_addressed": null
+        },
+        {
+          "segment_index": 4,
+          "type": "candid",
+          "start": 11.56,
+          "end": 14.34,
+          "summary": "Subject frustrated with delivery, says 'too much'.",
+          "director_direction": "Subject self-correction: 'it's too much'"
+        },
+        {
+          "segment_index": 5,
+          "type": "usable_take",
+          "start": 14.34,
+          "end": 16.32,
+          "transcript": "How to make your video go viral?",
+          "grammar": "good",
+          "flow": "smooth",
+          "confidence": "high",
+          "energy": "high",
+          "completeness": "full_line",
+          "issues": [],
+          "director_note_addressed": {
+            "direction": "Subject self-correction: 'it's too much'",
+            "addressed": true
+          }
+        },
+        {
+          "segment_index": 6,
+          "type": "physical_reset",
+          "start": 16.32,
+          "end": 20.12,
+          "summary": "Subject reaches for camera to stop recording."
+        }
+      ]
+    },
+    {
+      "clip_id": "Clip_2",
+      "message_summary": "Tip #1: Have big energy",
+      "segments": [
+        {
+          "segment_index": 0,
+          "type": "physical_reset",
+          "start": 0.0,
+          "end": 1.04,
+          "summary": "Intro prep."
+        },
+        {
+          "segment_index": 1,
+          "type": "usable_take",
+          "start": 1.04,
+          "end": 7.16,
+          "transcript": "The first thing you're gonna do for your video to go with RL is have a lot of energy.",
+          "grammar": "acceptable",
+          "flow": "smooth",
+          "confidence": "medium",
+          "energy": "medium",
+          "completeness": "full_line",
+          "issues": [
+            "slight stumble on 'viral' (sounds like RL)"
+          ],
+          "director_note_addressed": null
+        },
+        {
+          "segment_index": 2,
+          "type": "physical_reset",
+          "start": 7.16,
+          "end": 8.5,
+          "summary": "Pause between takes."
+        },
+        {
+          "segment_index": 3,
+          "type": "usable_take",
+          "start": 8.5,
+          "end": 12.82,
+          "transcript": "The best thing to do for your video to go viral is to have a lot of energy.",
+          "grammar": "good",
+          "flow": "smooth",
+          "confidence": "high",
+          "energy": "medium",
+          "completeness": "full_line",
+          "issues": [],
+          "director_note_addressed": null
+        },
+        {
+          "segment_index": 4,
+          "type": "physical_reset",
+          "start": 12.82,
+          "end": 13.78,
+          "summary": "Quick reset."
+        },
+        {
+          "segment_index": 5,
+          "type": "usable_take",
+          "start": 13.78,
+          "end": 17.96,
+          "transcript": "The best thing to do for your video to go with RL is have a lot of energy.",
+          "grammar": "good",
+          "flow": "smooth",
+          "confidence": "high",
+          "energy": "high",
+          "completeness": "full_line",
+          "issues": [
+            "Slurred 'viral' (sounds like RL)"
+          ],
+          "director_note_addressed": null
+        },
+        {
+          "segment_index": 6,
+          "type": "physical_reset",
+          "start": 17.96,
+          "end": 19.0,
+          "summary": "Subject prepares for final emphatic take."
+        },
+        {
+          "segment_index": 7,
+          "type": "usable_take",
+          "start": 19.0,
+          "end": 23.76,
+          "transcript": "The best thing you gotta do for your video to go viral is have big energy.",
+          "grammar": "acceptable",
+          "flow": "smooth",
+          "confidence": "high",
+          "energy": "high",
+          "completeness": "full_line",
+          "issues": [
+            "Informal phrasing 'big energy'"
+          ],
+          "director_note_addressed": null
+        }
+      ]
+    },
+    {
+      "clip_id": "Clip_3",
+      "message_summary": "Tip #2: Use a strong hook",
+      "segments": [
+        {
+          "segment_index": 0,
+          "type": "physical_reset",
+          "start": 0.0,
+          "end": 0.42,
+          "summary": "Prep."
+        },
+        {
+          "segment_index": 1,
+          "type": "usable_take",
+          "start": 0.42,
+          "end": 7.94,
+          "transcript": "Now the second thing you have to do for your video to go viral is to use a strong hook.",
+          "grammar": "good",
+          "flow": "smooth",
+          "confidence": "medium",
+          "energy": "medium",
+          "completeness": "full_line",
+          "issues": [],
+          "director_note_addressed": null
+        },
+        {
+          "segment_index": 2,
+          "type": "physical_reset",
+          "start": 7.94,
+          "end": 9.36,
+          "summary": "Reset."
+        },
+        {
+          "segment_index": 3,
+          "type": "usable_take",
+          "start": 9.36,
+          "end": 13.68,
+          "transcript": "Now the second thing you have to do for your video to go viral is to use a second hook.",
+          "grammar": "poor",
+          "flow": "smooth",
+          "confidence": "high",
+          "energy": "high",
+          "completeness": "full_line",
+          "issues": [
+            "Said 'second hook' instead of 'strong hook'"
+          ],
+          "director_note_addressed": null
+        },
+        {
+          "segment_index": 4,
+          "type": "candid",
+          "start": 13.68,
+          "end": 15.46,
+          "summary": "Subject realizes mistake, says 'No no no'.",
+          "director_direction": null
+        },
+        {
+          "segment_index": 5,
+          "type": "usable_take",
+          "start": 15.46,
+          "end": 21.0,
+          "transcript": "Now the next thing you got to do for your video to go viral is use a strong strong hook.",
+          "grammar": "good",
+          "flow": "smooth",
+          "confidence": "medium",
+          "energy": "medium",
+          "completeness": "full_line",
+          "issues": [
+            "Repetitive 'strong strong'"
+          ],
+          "director_note_addressed": null
+        },
+        {
+          "segment_index": 6,
+          "type": "physical_reset",
+          "start": 21.0,
+          "end": 29.12,
+          "summary": "Extended silent reset and mental preparation."
+        },
+        {
+          "segment_index": 7,
+          "type": "usable_take",
+          "start": 29.12,
+          "end": 34.08,
+          "transcript": "Now for your video to go viral, what you have to like do is use a strong hook.",
+          "grammar": "acceptable",
+          "flow": "minor_hesitation",
+          "confidence": "medium",
+          "energy": "medium",
+          "completeness": "full_line",
+          "issues": [
+            "Filler word 'like'"
+          ],
+          "director_note_addressed": null
+        },
+        {
+          "segment_index": 8,
+          "type": "physical_reset",
+          "start": 34.08,
+          "end": 35.34,
+          "summary": "Reset."
+        },
+        {
+          "segment_index": 9,
+          "type": "usable_take",
+          "start": 35.34,
+          "end": 39.32,
+          "transcript": "Now for your video to go viral, what you have to do is use a strong hook.",
+          "grammar": "good",
+          "flow": "smooth",
+          "confidence": "high",
+          "energy": "high",
+          "completeness": "full_line",
+          "issues": [],
+          "director_note_addressed": null
+        },
+        {
+          "segment_index": 10,
+          "type": "physical_reset",
+          "start": 39.32,
+          "end": 39.8,
+          "summary": "Reset."
+        },
+        {
+          "segment_index": 11,
+          "type": "usable_take",
+          "start": 39.8,
+          "end": 43.44,
+          "transcript": "Now for your video to go viral, what you have to do is use a strong hook.",
+          "grammar": "good",
+          "flow": "smooth",
+          "confidence": "high",
+          "energy": "high",
+          "completeness": "full_line",
+          "issues": [],
+          "director_note_addressed": null
+        }
+      ]
+    },
+    {
+      "clip_id": "Clip_4",
+      "message_summary": "Tip #3: Make people like it / Double tap + CTA",
+      "segments": [
+        {
+          "segment_index": 0,
+          "type": "physical_reset",
+          "start": 0.0,
+          "end": 2.32,
+          "summary": "Prep."
+        },
+        {
+          "segment_index": 1,
+          "type": "usable_take",
+          "start": 2.32,
+          "end": 4.82,
+          "transcript": "Now for your video to go viral.",
+          "grammar": "acceptable",
+          "flow": "smooth",
+          "confidence": "medium",
+          "energy": "medium",
+          "completeness": "partial",
+          "issues": [
+            "Incomplete sentence"
+          ],
+          "director_note_addressed": null
+        },
+        {
+          "segment_index": 2,
+          "type": "physical_reset",
+          "start": 4.82,
+          "end": 7.28,
+          "summary": "Reset."
+        },
+        {
+          "segment_index": 3,
+          "type": "usable_take",
+          "start": 7.28,
+          "end": 16.96,
+          "transcript": "The third thing you gotta do for your video to go viral is to make people like it.",
+          "grammar": "good",
+          "flow": "smooth",
+          "confidence": "high",
+          "energy": "medium",
+          "completeness": "full_line",
+          "issues": [],
+          "director_note_addressed": null
+        },
+        {
+          "segment_index": 4,
+          "type": "physical_reset",
+          "start": 16.96,
+          "end": 17.66,
+          "summary": "Reset."
+        },
+        {
+          "segment_index": 5,
+          "type": "usable_take",
+          "start": 17.66,
+          "end": 22.32,
+          "transcript": "Now the third thing to do for your video to go viral is make people like it.",
+          "grammar": "good",
+          "flow": "smooth",
+          "confidence": "high",
+          "energy": "medium",
+          "completeness": "full_line",
+          "issues": [],
+          "director_note_addressed": null
+        },
+        {
+          "segment_index": 6,
+          "type": "physical_reset",
+          "start": 22.32,
+          "end": 25.94,
+          "summary": "Reset."
+        },
+        {
+          "segment_index": 7,
+          "type": "usable_take",
+          "start": 25.94,
+          "end": 32.2,
+          "transcript": "Now the third thing you gotta do for your video to go viral is to make people actually like it.",
+          "grammar": "good",
+          "flow": "smooth",
+          "confidence": "high",
+          "energy": "high",
+          "completeness": "full_line",
+          "issues": [],
+          "director_note_addressed": null
+        },
+        {
+          "segment_index": 8,
+          "type": "physical_reset",
+          "start": 32.2,
+          "end": 32.62,
+          "summary": "Reset."
+        },
+        {
+          "segment_index": 9,
+          "type": "usable_take",
+          "start": 32.62,
+          "end": 37.08,
+          "transcript": "Now the third thing you gotta do for your video to go viral is make people actually like it.",
+          "grammar": "good",
+          "flow": "smooth",
+          "confidence": "high",
+          "energy": "high",
+          "completeness": "full_line",
+          "issues": [],
+          "director_note_addressed": null
+        },
+        {
+          "segment_index": 10,
+          "type": "physical_reset",
+          "start": 37.08,
+          "end": 37.68,
+          "summary": "Reset."
+        },
+        {
+          "segment_index": 11,
+          "type": "usable_take",
+          "start": 37.68,
+          "end": 40.08,
+          "transcript": "And by liking, I mean, tap it.",
+          "grammar": "good",
+          "flow": "smooth",
+          "confidence": "medium",
+          "energy": "medium",
+          "completeness": "full_line",
+          "issues": [],
+          "director_note_addressed": null
+        },
+        {
+          "segment_index": 12,
+          "type": "usable_take",
+          "start": 40.08,
+          "end": 41.4,
+          "transcript": "Double tap.",
+          "grammar": "good",
+          "flow": "smooth",
+          "confidence": "medium",
+          "energy": "medium",
+          "completeness": "full_line",
+          "issues": [
+            "Fragment"
+          ],
+          "director_note_addressed": null
+        },
+        {
+          "segment_index": 13,
+          "type": "usable_take",
+          "start": 41.4,
+          "end": 43.44,
+          "transcript": "And by liking, I mean double tap it.",
+          "grammar": "good",
+          "flow": "smooth",
+          "confidence": "high",
+          "energy": "high",
+          "completeness": "full_line",
+          "issues": [],
+          "director_note_addressed": null
+        },
+        {
+          "segment_index": 14,
+          "type": "physical_reset",
+          "start": 43.44,
+          "end": 58.66,
+          "summary": "Long pause, subject hums and fixes hair."
+        },
+        {
+          "segment_index": 15,
+          "type": "usable_take",
+          "start": 58.66,
+          "end": 62.56,
+          "transcript": "If you want a video, if you want your videos to grow viral, what you have?",
+          "grammar": "poor",
+          "flow": "awkward_pauses",
+          "confidence": "low",
+          "energy": "low",
+          "completeness": "false_start",
+          "issues": [
+            "Incorrect grammar 'grow viral'",
+            "False start"
+          ],
+          "director_note_addressed": null
+        },
+        {
+          "segment_index": 16,
+          "type": "candid",
+          "start": 62.56,
+          "end": 70.28,
+          "summary": "Subject curses and tells editor to cut that shit.",
+          "director_direction": "Self-direction: 'Cut that shit'"
+        },
+        {
+          "segment_index": 17,
+          "type": "physical_reset",
+          "start": 70.28,
+          "end": 82.22,
+          "summary": "Extended reset."
+        },
+        {
+          "segment_index": 18,
+          "type": "usable_take",
+          "start": 82.22,
+          "end": 85.16,
+          "transcript": "If you found this video helpful, no.",
+          "grammar": "good",
+          "flow": "smooth",
+          "confidence": "medium",
+          "energy": "medium",
+          "completeness": "false_start",
+          "issues": [],
+          "director_note_addressed": null
+        },
+        {
+          "segment_index": 19,
+          "type": "physical_reset",
+          "start": 85.16,
+          "end": 89.14,
+          "summary": "Reset."
+        },
+        {
+          "segment_index": 20,
+          "type": "usable_take",
+          "start": 89.14,
+          "end": 95.1,
+          "transcript": "If you found this video helpful, like it and I'll see you.",
+          "grammar": "good",
+          "flow": "smooth",
+          "confidence": "high",
+          "energy": "medium",
+          "completeness": "full_line",
+          "issues": [],
+          "director_note_addressed": null
+        },
+        {
+          "segment_index": 21,
+          "type": "usable_take",
+          "start": 95.1,
+          "end": 99.94,
+          "transcript": "If you found this video helpful, please like it.",
+          "grammar": "good",
+          "flow": "smooth",
+          "confidence": "high",
+          "energy": "medium",
+          "completeness": "full_line",
+          "issues": [],
+          "director_note_addressed": null
+        }
+      ]
+    }
+  ],
+  "script": {
+    "structure": [
+      {
+        "position": 1,
+        "role": "hook",
+        "message": "Hook: How to make your video go viral",
+        "selected_clip": "Clip_1",
+        "selected_segment_index": 5,
+        "start": 14.34,
+        "end": 16.32,
+        "transcript": "How to make your video go viral?",
+        "selection_reasoning": "Highest energy and best flow of the three attempts. Previous attempt was stuttered.",
+        "word_timestamps": [
+          {
+            "word": "How",
+            "start": 14.34,
+            "end": 14.9,
+            "probability": 0.95
+          },
+          {
+            "word": "to",
+            "start": 14.9,
+            "end": 15.02,
+            "probability": 0.99
+          },
+          {
+            "word": "make",
+            "start": 15.02,
+            "end": 15.16,
+            "probability": 0.99
+          },
+          {
+            "word": "your",
+            "start": 15.16,
+            "end": 15.34,
+            "probability": 0.97
+          },
+          {
+            "word": "video",
+            "start": 15.34,
+            "end": 15.6,
+            "probability": 0.99
+          },
+          {
+            "word": "go",
+            "start": 15.6,
+            "end": 15.86,
+            "probability": 0.98
+          },
+          {
+            "word": "viral?",
+            "start": 15.86,
+            "end": 16.32,
+            "probability": 1.0
+          }
+        ],
+        "visual_metadata": [
+          {
+            "start": "00:14.200",
+            "end": "00:18.200",
+            "scene_description": "Third and final take of the hook.",
+            "visual_action": "Subject claps his hands, rubs them quickly, then delivers the line with a single finger pointed directly at the lens for emphasis.",
+            "content_type": "talking head",
+            "eye_behavior": "Very intense direct eye contact, unblinking.",
+            "distance_from_camera": "Medium close-up",
+            "emotion_on_face": "Confident and authoritative.",
+            "technical_notes": {
+              "focus_state": "Crisp on eyes",
+              "camera_feel": "Stable",
+              "composition": "Centered"
+            },
+            "performance": {
+              "vocal_prep": "Sharp delivery begins at 00:15.5",
+              "energy_and_tone": "High-octane, punchy delivery.",
+              "transcript_summary": "How to make your video go viral!"
+            }
+          }
+        ]
+      },
+      {
+        "position": 2,
+        "role": "body",
+        "message": "Tip #1: Big Energy",
+        "selected_clip": "Clip_2",
+        "selected_segment_index": 7,
+        "start": 19.0,
+        "end": 23.76,
+        "transcript": "The best thing you gotta do for your video to go viral is have big energy.",
+        "selection_reasoning": "Selected for highest energy ('big energy') which matches the content of the tip itself. Earlier takes were 'lot of energy' and less punchy.",
+        "word_timestamps": [
+          {
+            "word": "The",
+            "start": 19.0,
+            "end": 19.4,
+            "probability": 0.63
+          },
+          {
+            "word": "best",
+            "start": 19.4,
+            "end": 19.72,
+            "probability": 0.99
+          },
+          {
+            "word": "thing",
+            "start": 19.72,
+            "end": 19.88,
+            "probability": 0.94
+          },
+          {
+            "word": "you",
+            "start": 19.88,
+            "end": 20.02,
+            "probability": 0.96
+          },
+          {
+            "word": "gotta",
+            "start": 20.02,
+            "end": 20.2,
+            "probability": 0.47
+          },
+          {
+            "word": "do",
+            "start": 20.2,
+            "end": 20.42,
+            "probability": 0.99
+          },
+          {
+            "word": "for",
+            "start": 20.42,
+            "end": 20.58,
+            "probability": 0.99
+          },
+          {
+            "word": "your",
+            "start": 20.58,
+            "end": 20.78,
+            "probability": 0.97
+          },
+          {
+            "word": "video",
+            "start": 20.78,
+            "end": 20.96,
+            "probability": 0.9
+          },
+          {
+            "word": "to",
+            "start": 20.96,
+            "end": 21.12,
+            "probability": 0.91
+          },
+          {
+            "word": "go",
+            "start": 21.12,
+            "end": 21.3,
+            "probability": 0.97
+          },
+          {
+            "word": "viral",
+            "start": 21.3,
+            "end": 21.72,
+            "probability": 1.0
+          },
+          {
+            "word": "is",
+            "start": 21.72,
+            "end": 22.0,
+            "probability": 0.97
+          },
+          {
+            "word": "have",
+            "start": 22.0,
+            "end": 22.2,
+            "probability": 0.96
+          },
+          {
+            "word": "big",
+            "start": 22.2,
+            "end": 22.9,
+            "probability": 0.85
+          },
+          {
+            "word": "energy.",
+            "start": 22.9,
+            "end": 23.76,
+            "probability": 0.99
+          }
+        ],
+        "visual_metadata": [
+          {
+            "start": "00:18.800",
+            "end": "00:24.000",
+            "scene_description": "Fourth take of the advice with emphasis on the ending.",
+            "visual_action": "Subject delivers the line with a point and a firm gesture on the word 'big'.",
+            "content_type": "talking head",
+            "eye_behavior": "Locked onto lens.",
+            "distance_from_camera": "Close-up",
+            "emotion_on_face": "Determined and emphatic.",
+            "technical_notes": {
+              "focus_state": "Sharp.",
+              "camera_feel": "Steady handheld.",
+              "composition": "Centered close-up."
+            },
+            "performance": {
+              "vocal_prep": "Sharp inhale, starts at 00:19.2.",
+              "energy_and_tone": "High-octane delivery with emphasis on 'big energy'.",
+              "transcript_summary": "The best thing you gotta do for your video to go viral is have big energy."
+            }
+          }
+        ]
+      },
+      {
+        "position": 3,
+        "role": "body",
+        "message": "Tip #2: Strong Hook",
+        "selected_clip": "Clip_3",
+        "selected_segment_index": 11,
+        "start": 39.8,
+        "end": 43.44,
+        "transcript": "Now for your video to go viral, what you have to do is use a strong hook.",
+        "selection_reasoning": "This is the final 'safety' take. It is grammatically clean, high confidence, and high energy. It avoids the repetitive phrasing 'strong strong hook' found in earlier takes.",
+        "word_timestamps": [
+          {
+            "word": "Now",
+            "start": 39.8,
+            "end": 40.24,
+            "probability": 0.97
+          },
+          {
+            "word": "for",
+            "start": 40.24,
+            "end": 40.46,
+            "probability": 0.98
+          },
+          {
+            "word": "your",
+            "start": 40.46,
+            "end": 40.62,
+            "probability": 0.92
+          },
+          {
+            "word": "video",
+            "start": 40.62,
+            "end": 40.8,
+            "probability": 0.99
+          },
+          {
+            "word": "to",
+            "start": 40.8,
+            "end": 40.96,
+            "probability": 0.99
+          },
+          {
+            "word": "go",
+            "start": 40.96,
+            "end": 41.1,
+            "probability": 0.99
+          },
+          {
+            "word": "viral,",
+            "start": 41.1,
+            "end": 41.46,
+            "probability": 1.0
+          },
+          {
+            "word": "what",
+            "start": 41.72,
+            "end": 41.8,
+            "probability": 0.99
+          },
+          {
+            "word": "you",
+            "start": 41.8,
+            "end": 41.96,
+            "probability": 1.0
+          },
+          {
+            "word": "have",
+            "start": 41.96,
+            "end": 42.1,
+            "probability": 0.99
+          },
+          {
+            "word": "to",
+            "start": 42.1,
+            "end": 42.28,
+            "probability": 0.99
+          },
+          {
+            "word": "do",
+            "start": 42.28,
+            "end": 42.42,
+            "probability": 0.99
+          },
+          {
+            "word": "is",
+            "start": 42.42,
+            "end": 42.54,
+            "probability": 0.99
+          },
+          {
+            "word": "use",
+            "start": 42.54,
+            "end": 42.68,
+            "probability": 0.97
+          },
+          {
+            "word": "a",
+            "start": 42.68,
+            "end": 42.82,
+            "probability": 0.99
+          },
+          {
+            "word": "strong",
+            "start": 42.82,
+            "end": 43.06,
+            "probability": 1.0
+          },
+          {
+            "word": "hook.",
+            "start": 43.06,
+            "end": 43.44,
+            "probability": 1.0
+          }
+        ],
+        "visual_metadata": [
+          {
+            "start": "00:39.500",
+            "end": "00:44.800",
+            "scene_description": "Final take of the sequence.",
+            "visual_action": "Subject gestures with palms up then points directly at the lens.",
+            "content_type": "talking head",
+            "eye_behavior": "Locked onto lens",
+            "distance_from_camera": "Close-up",
+            "emotion_on_face": "High energy",
+            "technical_notes": {
+              "focus_state": "Crisp",
+              "camera_feel": "Stable handheld",
+              "composition": "Centered close-up"
+            },
+            "performance": {
+              "vocal_prep": "First word at 00:39.7",
+              "energy_and_tone": "Punchy and professional",
+              "transcript_summary": "Now for your video to go viral, what you have to do is use a strong hook."
+            }
+          }
+        ]
+      },
+      {
+        "position": 4,
+        "role": "body",
+        "message": "Tip #3: Make people like it",
+        "selected_clip": "Clip_4",
+        "selected_segment_index": 9,
+        "start": 32.62,
+        "end": 37.08,
+        "transcript": "Now the third thing you gotta do for your video to go viral is make people actually like it.",
+        "selection_reasoning": "This take uses 'actually like it' which adds emphasis compared to previous takes. It flows smoothly into the clarification point.",
+        "word_timestamps": [
+          {
+            "word": "Now",
+            "start": 32.62,
+            "end": 32.92,
+            "probability": 0.98
+          },
+          {
+            "word": "the",
+            "start": 32.92,
+            "end": 33.06,
+            "probability": 0.97
+          },
+          {
+            "word": "third",
+            "start": 33.06,
+            "end": 33.3,
+            "probability": 0.98
+          },
+          {
+            "word": "thing",
+            "start": 33.3,
+            "end": 33.48,
+            "probability": 0.99
+          },
+          {
+            "word": "you",
+            "start": 33.48,
+            "end": 33.6,
+            "probability": 0.99
+          },
+          {
+            "word": "gotta",
+            "start": 33.6,
+            "end": 33.76,
+            "probability": 0.97
+          },
+          {
+            "word": "do",
+            "start": 33.76,
+            "end": 33.98,
+            "probability": 0.99
+          },
+          {
+            "word": "for",
+            "start": 33.98,
+            "end": 34.14,
+            "probability": 0.99
+          },
+          {
+            "word": "your",
+            "start": 34.14,
+            "end": 34.26,
+            "probability": 0.93
+          },
+          {
+            "word": "video",
+            "start": 34.26,
+            "end": 34.46,
+            "probability": 0.99
+          },
+          {
+            "word": "to",
+            "start": 34.46,
+            "end": 34.64,
+            "probability": 0.98
+          },
+          {
+            "word": "go",
+            "start": 34.64,
+            "end": 34.8,
+            "probability": 0.99
+          },
+          {
+            "word": "viral",
+            "start": 34.8,
+            "end": 35.18,
+            "probability": 1.0
+          },
+          {
+            "word": "is",
+            "start": 35.18,
+            "end": 35.42,
+            "probability": 0.99
+          },
+          {
+            "word": "make",
+            "start": 35.42,
+            "end": 35.6,
+            "probability": 0.93
+          },
+          {
+            "word": "people",
+            "start": 35.6,
+            "end": 35.92,
+            "probability": 1.0
+          },
+          {
+            "word": "actually",
+            "start": 35.92,
+            "end": 36.38,
+            "probability": 0.99
+          },
+          {
+            "word": "like",
+            "start": 36.38,
+            "end": 36.78,
+            "probability": 0.99
+          },
+          {
+            "word": "it.",
+            "start": 36.78,
+            "end": 37.08,
+            "probability": 1.0
+          }
+        ],
+        "visual_metadata": [
+          {
+            "start": "00:25.500",
+            "end": "00:44.000",
+            "scene_description": "Second take with more emphasis and additional detail.",
+            "visual_action": "Subject leans in slightly, delivering a more energetic version of the previous line and adding a 'double tap' instruction.",
+            "content_type": "talking head",
+            "eye_behavior": "Intense direct eye contact.",
+            "distance_from_camera": "Medium close-up",
+            "emotion_on_face": "Confident and engaging",
+            "technical_notes": {
+              "focus_state": "Crisp",
+              "camera_feel": "Steady",
+              "composition": "Centered horizontally."
+            },
+            "performance": {
+              "vocal_prep": "Quick reset breath at 00:25.6",
+              "energy_and_tone": "Higher energy, persuasive",
+              "transcript_summary": "The third thing you gotta do is make people actually like it. And by liking I mean double tap it."
+            }
+          }
+        ]
+      },
+      {
+        "position": 5,
+        "role": "body",
+        "message": "Clarification: Double tap",
+        "selected_clip": "Clip_4",
+        "selected_segment_index": 13,
+        "start": 41.4,
+        "end": 43.44,
+        "transcript": "And by liking, I mean double tap it.",
+        "selection_reasoning": "Concise and high energy clarification that connects directly to the previous line.",
+        "word_timestamps": [
+          {
+            "word": "And",
+            "start": 41.4,
+            "end": 41.48,
+            "probability": 0.98
+          },
+          {
+            "word": "by",
+            "start": 41.48,
+            "end": 41.64,
+            "probability": 1.0
+          },
+          {
+            "word": "liking,",
+            "start": 41.64,
+            "end": 42.0,
+            "probability": 1.0
+          },
+          {
+            "word": "I",
+            "start": 42.22,
+            "end": 42.36,
+            "probability": 1.0
+          },
+          {
+            "word": "mean",
+            "start": 42.36,
+            "end": 42.54,
+            "probability": 1.0
+          },
+          {
+            "word": "double",
+            "start": 42.54,
+            "end": 42.92,
+            "probability": 0.67
+          },
+          {
+            "word": "tap",
+            "start": 42.92,
+            "end": 43.16,
+            "probability": 0.98
+          },
+          {
+            "word": "it.",
+            "start": 43.16,
+            "end": 43.44,
+            "probability": 0.99
+          }
+        ],
+        "visual_metadata": [
+          {
+            "start": "00:25.500",
+            "end": "00:44.000",
+            "scene_description": "Second take with more emphasis and additional detail.",
+            "visual_action": "Subject leans in slightly, delivering a more energetic version of the previous line and adding a 'double tap' instruction.",
+            "content_type": "talking head",
+            "eye_behavior": "Intense direct eye contact.",
+            "distance_from_camera": "Medium close-up",
+            "emotion_on_face": "Confident and engaging",
+            "technical_notes": {
+              "focus_state": "Crisp",
+              "camera_feel": "Steady",
+              "composition": "Centered horizontally."
+            },
+            "performance": {
+              "vocal_prep": "Quick reset breath at 00:25.6",
+              "energy_and_tone": "Higher energy, persuasive",
+              "transcript_summary": "The third thing you gotta do is make people actually like it. And by liking I mean double tap it."
+            }
+          }
+        ]
+      },
+      {
+        "position": 6,
+        "role": "CTA",
+        "message": "Call to Action",
+        "selected_clip": "Clip_4",
+        "selected_segment_index": 21,
+        "start": 95.1,
+        "end": 99.94,
+        "transcript": "If you found this video helpful, please like it.",
+        "selection_reasoning": "Simple, polite, and well-delivered. Previous attempt (false start) and the attempt before that ('I'll see you') were less direct.",
+        "word_timestamps": [
+          {
+            "word": "If",
+            "start": 95.1,
+            "end": 95.68,
+            "probability": 0.8
+          },
+          {
+            "word": "you",
+            "start": 95.68,
+            "end": 95.88,
+            "probability": 1.0
+          },
+          {
+            "word": "found",
+            "start": 95.88,
+            "end": 96.34,
+            "probability": 0.96
+          },
+          {
+            "word": "this",
+            "start": 96.34,
+            "end": 97.28,
+            "probability": 0.97
+          },
+          {
+            "word": "video",
+            "start": 97.28,
+            "end": 97.54,
+            "probability": 1.0
+          },
+          {
+            "word": "helpful,",
+            "start": 97.54,
+            "end": 97.96,
+            "probability": 1.0
+          },
+          {
+            "word": "please",
+            "start": 98.32,
+            "end": 98.56,
+            "probability": 0.98
+          },
+          {
+            "word": "like",
+            "start": 98.56,
+            "end": 98.8,
+            "probability": 0.95
+          },
+          {
+            "word": "it.",
+            "start": 98.8,
+            "end": 99.94,
+            "probability": 0.99
+          }
+        ],
+        "visual_metadata": [
+          {
+            "start": "01:21.000",
+            "end": "01:44.640",
+            "scene_description": "Recording multiple variations of the Call to Action (CTA).",
+            "visual_action": "Subject tries several iterations of a closing line, using hand gestures to emphasize the 'like' action.",
+            "content_type": "talking head",
+            "eye_behavior": "Pinned to the lens for each 'take'.",
+            "distance_from_camera": "Close-up",
+            "emotion_on_face": "Professional, friendly",
+            "technical_notes": {
+              "focus_state": "Sharp",
+              "camera_feel": "Relatively stable",
+              "composition": "Tight framing on face and upper chest."
+            },
+            "performance": {
+              "vocal_prep": "Clears throat at 01:21.5",
+              "energy_and_tone": "Varying degrees of upbeat energy",
+              "transcript_summary": "Repeated variations of: 'If you found this video helpful, please like it.'"
+            }
+          }
+        ]
+      }
+    ],
+    "full_script": "How to make your video go viral? The best thing you gotta do for your video to go viral is have big energy. Now for your video to go viral, what you have to do is use a strong hook. Now the third thing you gotta do for your video to go viral is make people actually like it. And by liking, I mean double tap it. If you found this video helpful, please like it.",
+    "cohesion_notes": [
+      "There is a slight inconsistency in the numbering of the tips: 'The best thing' -> [No number] -> 'The third thing'. However, these specific takes were chosen because they had the highest energy and best performance, which is critical for the 'viral video' style.",
+      "The phrase 'for your video to go viral' is repeated in almost every sentence. In a fast-paced social media edit, this repetition creates a rhythmic cadence, but it is noticeable.",
+      "The transition from Tip 3 ('actually like it') to the clarification ('And by liking...') is seamless."
+    ],
+    "total_estimated_duration": 22.1
+  },
+  "user_instructions": {
+    "system_note": "DISCLAIMER: The following entries are user-provided instructions for the editing and processing of the project clips.",
+    "project_details": {
+      "name": "Jim",
+      "summary": "",
+      "tone": "",
+      "pace": "",
+      "subtitles": "",
+      "additional_notes": ""
+    }
+  }
+}

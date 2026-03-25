@@ -1,0 +1,692 @@
+[
+    {
+        "word": "Now",
+        "start": 0.42,
+        "end": 0.82,
+        "probability": 0.5
+    },
+    {
+        "word": "the",
+        "start": 0.82,
+        "end": 1.08,
+        "probability": 0.71
+    },
+    {
+        "word": "second",
+        "start": 1.08,
+        "end": 1.46,
+        "probability": 0.93
+    },
+    {
+        "word": "thing",
+        "start": 1.46,
+        "end": 1.72,
+        "probability": 0.97
+    },
+    {
+        "word": "you",
+        "start": 1.72,
+        "end": 2.08,
+        "probability": 0.92
+    },
+    {
+        "word": "have",
+        "start": 2.08,
+        "end": 2.7,
+        "probability": 0.97
+    },
+    {
+        "word": "to",
+        "start": 2.7,
+        "end": 2.9,
+        "probability": 0.99
+    },
+    {
+        "word": "do",
+        "start": 2.9,
+        "end": 3.04,
+        "probability": 1.0
+    },
+    {
+        "word": "for",
+        "start": 3.04,
+        "end": 3.24,
+        "probability": 0.96
+    },
+    {
+        "word": "your",
+        "start": 3.24,
+        "end": 3.4,
+        "probability": 0.93
+    },
+    {
+        "word": "video",
+        "start": 3.4,
+        "end": 3.56,
+        "probability": 0.97
+    },
+    {
+        "word": "to",
+        "start": 3.56,
+        "end": 3.76,
+        "probability": 0.94
+    },
+    {
+        "word": "go",
+        "start": 3.76,
+        "end": 3.94,
+        "probability": 0.9
+    },
+    {
+        "word": "viral",
+        "start": 3.94,
+        "end": 4.3,
+        "probability": 1.0
+    },
+    {
+        "word": "is",
+        "start": 4.3,
+        "end": 6.72,
+        "probability": 0.77
+    },
+    {
+        "word": "to",
+        "start": 6.72,
+        "end": 7.0,
+        "probability": 0.96
+    },
+    {
+        "word": "use",
+        "start": 7.0,
+        "end": 7.24,
+        "probability": 0.97
+    },
+    {
+        "word": "a",
+        "start": 7.24,
+        "end": 7.48,
+        "probability": 0.89
+    },
+    {
+        "word": "strong",
+        "start": 7.48,
+        "end": 7.64,
+        "probability": 0.98
+    },
+    {
+        "word": "hook.",
+        "start": 7.64,
+        "end": 7.94,
+        "probability": 0.97
+    },
+    {
+        "word": "Now",
+        "start": 9.36,
+        "end": 9.48,
+        "probability": 0.86
+    },
+    {
+        "word": "the",
+        "start": 9.48,
+        "end": 9.62,
+        "probability": 0.95
+    },
+    {
+        "word": "second",
+        "start": 9.62,
+        "end": 9.9,
+        "probability": 0.98
+    },
+    {
+        "word": "thing",
+        "start": 9.9,
+        "end": 10.1,
+        "probability": 0.99
+    },
+    {
+        "word": "you",
+        "start": 10.1,
+        "end": 10.26,
+        "probability": 0.98
+    },
+    {
+        "word": "have",
+        "start": 10.26,
+        "end": 10.36,
+        "probability": 0.99
+    },
+    {
+        "word": "to",
+        "start": 10.36,
+        "end": 10.54,
+        "probability": 0.99
+    },
+    {
+        "word": "do",
+        "start": 10.54,
+        "end": 10.68,
+        "probability": 1.0
+    },
+    {
+        "word": "for",
+        "start": 10.68,
+        "end": 10.84,
+        "probability": 0.98
+    },
+    {
+        "word": "your",
+        "start": 10.84,
+        "end": 11.0,
+        "probability": 0.98
+    },
+    {
+        "word": "video",
+        "start": 11.0,
+        "end": 11.24,
+        "probability": 0.98
+    },
+    {
+        "word": "to",
+        "start": 11.24,
+        "end": 11.42,
+        "probability": 0.96
+    },
+    {
+        "word": "go",
+        "start": 11.42,
+        "end": 11.6,
+        "probability": 0.98
+    },
+    {
+        "word": "viral",
+        "start": 11.6,
+        "end": 12.0,
+        "probability": 1.0
+    },
+    {
+        "word": "is",
+        "start": 12.0,
+        "end": 12.36,
+        "probability": 0.97
+    },
+    {
+        "word": "to",
+        "start": 12.36,
+        "end": 12.54,
+        "probability": 0.98
+    },
+    {
+        "word": "use",
+        "start": 12.54,
+        "end": 12.78,
+        "probability": 0.98
+    },
+    {
+        "word": "a",
+        "start": 12.78,
+        "end": 12.98,
+        "probability": 0.9
+    },
+    {
+        "word": "second",
+        "start": 12.98,
+        "end": 13.36,
+        "probability": 0.96
+    },
+    {
+        "word": "hook.",
+        "start": 13.36,
+        "end": 13.68,
+        "probability": 0.98
+    },
+    {
+        "word": "No",
+        "start": 14.32,
+        "end": 14.44,
+        "probability": 0.44
+    },
+    {
+        "word": "no",
+        "start": 14.44,
+        "end": 14.78,
+        "probability": 0.26
+    },
+    {
+        "word": "no.",
+        "start": 14.78,
+        "end": 15.08,
+        "probability": 0.74
+    },
+    {
+        "word": "Now",
+        "start": 15.46,
+        "end": 15.86,
+        "probability": 0.91
+    },
+    {
+        "word": "the",
+        "start": 15.86,
+        "end": 16.64,
+        "probability": 0.66
+    },
+    {
+        "word": "next",
+        "start": 16.64,
+        "end": 17.14,
+        "probability": 0.9
+    },
+    {
+        "word": "thing",
+        "start": 17.14,
+        "end": 17.34,
+        "probability": 1.0
+    },
+    {
+        "word": "you",
+        "start": 17.34,
+        "end": 17.46,
+        "probability": 0.98
+    },
+    {
+        "word": "got",
+        "start": 17.46,
+        "end": 17.62,
+        "probability": 0.37
+    },
+    {
+        "word": "to",
+        "start": 17.62,
+        "end": 17.72,
+        "probability": 0.98
+    },
+    {
+        "word": "do",
+        "start": 17.72,
+        "end": 17.86,
+        "probability": 1.0
+    },
+    {
+        "word": "for",
+        "start": 17.86,
+        "end": 18.0,
+        "probability": 0.99
+    },
+    {
+        "word": "your",
+        "start": 18.0,
+        "end": 18.16,
+        "probability": 0.97
+    },
+    {
+        "word": "video",
+        "start": 18.16,
+        "end": 18.42,
+        "probability": 0.98
+    },
+    {
+        "word": "to",
+        "start": 18.42,
+        "end": 18.58,
+        "probability": 0.94
+    },
+    {
+        "word": "go",
+        "start": 18.58,
+        "end": 18.74,
+        "probability": 0.99
+    },
+    {
+        "word": "viral",
+        "start": 18.74,
+        "end": 19.12,
+        "probability": 1.0
+    },
+    {
+        "word": "is",
+        "start": 19.12,
+        "end": 19.7,
+        "probability": 0.65
+    },
+    {
+        "word": "use",
+        "start": 19.7,
+        "end": 19.92,
+        "probability": 0.89
+    },
+    {
+        "word": "a",
+        "start": 19.92,
+        "end": 20.06,
+        "probability": 0.69
+    },
+    {
+        "word": "strong",
+        "start": 20.06,
+        "end": 20.34,
+        "probability": 0.99
+    },
+    {
+        "word": "strong",
+        "start": 20.34,
+        "end": 20.78,
+        "probability": 0.92
+    },
+    {
+        "word": "hook.",
+        "start": 20.78,
+        "end": 21.0,
+        "probability": 0.99
+    },
+    {
+        "word": "Now",
+        "start": 29.12,
+        "end": 29.56,
+        "probability": 0.9
+    },
+    {
+        "word": "for",
+        "start": 29.56,
+        "end": 29.8,
+        "probability": 0.89
+    },
+    {
+        "word": "your",
+        "start": 29.8,
+        "end": 29.98,
+        "probability": 0.99
+    },
+    {
+        "word": "video",
+        "start": 29.98,
+        "end": 30.28,
+        "probability": 0.99
+    },
+    {
+        "word": "to",
+        "start": 30.28,
+        "end": 30.46,
+        "probability": 0.97
+    },
+    {
+        "word": "go",
+        "start": 30.46,
+        "end": 30.66,
+        "probability": 0.98
+    },
+    {
+        "word": "viral,",
+        "start": 30.66,
+        "end": 31.12,
+        "probability": 1.0
+    },
+    {
+        "word": "what",
+        "start": 31.36,
+        "end": 31.54,
+        "probability": 0.98
+    },
+    {
+        "word": "you",
+        "start": 31.54,
+        "end": 31.68,
+        "probability": 1.0
+    },
+    {
+        "word": "have",
+        "start": 31.68,
+        "end": 31.88,
+        "probability": 0.99
+    },
+    {
+        "word": "to",
+        "start": 31.88,
+        "end": 32.06,
+        "probability": 1.0
+    },
+    {
+        "word": "like",
+        "start": 32.06,
+        "end": 32.32,
+        "probability": 0.96
+    },
+    {
+        "word": "do",
+        "start": 32.32,
+        "end": 32.66,
+        "probability": 0.65
+    },
+    {
+        "word": "is",
+        "start": 32.66,
+        "end": 33.02,
+        "probability": 0.97
+    },
+    {
+        "word": "use",
+        "start": 33.02,
+        "end": 33.34,
+        "probability": 0.94
+    },
+    {
+        "word": "a",
+        "start": 33.34,
+        "end": 33.54,
+        "probability": 0.81
+    },
+    {
+        "word": "strong",
+        "start": 33.54,
+        "end": 33.76,
+        "probability": 1.0
+    },
+    {
+        "word": "hook.",
+        "start": 33.76,
+        "end": 34.08,
+        "probability": 1.0
+    },
+    {
+        "word": "Now",
+        "start": 35.34,
+        "end": 35.6,
+        "probability": 0.98
+    },
+    {
+        "word": "for",
+        "start": 35.6,
+        "end": 35.78,
+        "probability": 0.97
+    },
+    {
+        "word": "your",
+        "start": 35.78,
+        "end": 35.94,
+        "probability": 0.99
+    },
+    {
+        "word": "video",
+        "start": 35.94,
+        "end": 36.16,
+        "probability": 0.99
+    },
+    {
+        "word": "to",
+        "start": 36.16,
+        "end": 36.3,
+        "probability": 0.99
+    },
+    {
+        "word": "go",
+        "start": 36.3,
+        "end": 36.44,
+        "probability": 1.0
+    },
+    {
+        "word": "viral,",
+        "start": 36.44,
+        "end": 36.8,
+        "probability": 1.0
+    },
+    {
+        "word": "what",
+        "start": 37.0,
+        "end": 37.14,
+        "probability": 0.99
+    },
+    {
+        "word": "you",
+        "start": 37.14,
+        "end": 37.3,
+        "probability": 1.0
+    },
+    {
+        "word": "have",
+        "start": 37.3,
+        "end": 37.5,
+        "probability": 1.0
+    },
+    {
+        "word": "to",
+        "start": 37.5,
+        "end": 37.66,
+        "probability": 0.99
+    },
+    {
+        "word": "do",
+        "start": 37.66,
+        "end": 37.84,
+        "probability": 1.0
+    },
+    {
+        "word": "is",
+        "start": 37.84,
+        "end": 37.98,
+        "probability": 0.99
+    },
+    {
+        "word": "use",
+        "start": 37.98,
+        "end": 38.24,
+        "probability": 0.91
+    },
+    {
+        "word": "a",
+        "start": 38.24,
+        "end": 38.72,
+        "probability": 0.94
+    },
+    {
+        "word": "strong",
+        "start": 38.72,
+        "end": 38.96,
+        "probability": 0.99
+    },
+    {
+        "word": "hook.",
+        "start": 38.96,
+        "end": 39.32,
+        "probability": 1.0
+    },
+    {
+        "word": "Now",
+        "start": 39.8,
+        "end": 40.24,
+        "probability": 0.97
+    },
+    {
+        "word": "for",
+        "start": 40.24,
+        "end": 40.46,
+        "probability": 0.98
+    },
+    {
+        "word": "your",
+        "start": 40.46,
+        "end": 40.62,
+        "probability": 0.92
+    },
+    {
+        "word": "video",
+        "start": 40.62,
+        "end": 40.8,
+        "probability": 0.99
+    },
+    {
+        "word": "to",
+        "start": 40.8,
+        "end": 40.96,
+        "probability": 0.99
+    },
+    {
+        "word": "go",
+        "start": 40.96,
+        "end": 41.1,
+        "probability": 0.99
+    },
+    {
+        "word": "viral,",
+        "start": 41.1,
+        "end": 41.46,
+        "probability": 1.0
+    },
+    {
+        "word": "what",
+        "start": 41.72,
+        "end": 41.8,
+        "probability": 0.99
+    },
+    {
+        "word": "you",
+        "start": 41.8,
+        "end": 41.96,
+        "probability": 1.0
+    },
+    {
+        "word": "have",
+        "start": 41.96,
+        "end": 42.1,
+        "probability": 0.99
+    },
+    {
+        "word": "to",
+        "start": 42.1,
+        "end": 42.28,
+        "probability": 0.99
+    },
+    {
+        "word": "do",
+        "start": 42.28,
+        "end": 42.42,
+        "probability": 0.99
+    },
+    {
+        "word": "is",
+        "start": 42.42,
+        "end": 42.54,
+        "probability": 0.99
+    },
+    {
+        "word": "use",
+        "start": 42.54,
+        "end": 42.68,
+        "probability": 0.97
+    },
+    {
+        "word": "a",
+        "start": 42.68,
+        "end": 42.82,
+        "probability": 0.99
+    },
+    {
+        "word": "strong",
+        "start": 42.82,
+        "end": 43.06,
+        "probability": 1.0
+    },
+    {
+        "word": "hook.",
+        "start": 43.06,
+        "end": 43.44,
+        "probability": 1.0
+    }
+]

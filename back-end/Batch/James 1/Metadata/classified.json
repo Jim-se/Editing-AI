@@ -1,0 +1,71 @@
+{
+  "structure": {
+    "1_hook": "Address the viral objection directly to immediately capture the target audience.",
+    "2_proof": "Agree with the premise (you *can* cook for 5 people with that money) to disarm the viewer and build trust.",
+    "3_expansion": "Deliver the core thesis: Delivery is a luxury of convenience and craving, not a financial hack.",
+    "4_credibility_and_payoff": "List exactly what the customer gets for the money (triple burger, no effort required).",
+    "5_cta_and_humor": "A provocative closing statement followed by a blooper-style humorous outtake about his socks to humanize the chef."
+  },
+  "selected_clips": [
+    {
+      "clip_id": "Clip_1",
+      "start": 1.18,
+      "end": 4.74,
+      "type": "usable_take",
+      "reasoning": "Strong, direct hook. He immediately establishes the premise and the conflict (the 9.5 euro objection).",
+      "transcript": "Εδώ ρε φίλε λέει ένας με 9 5 ευρώ τρώει για 5 άτομα"
+    },
+    {
+      "clip_id": "Clip_1",
+      "start": 12.62,
+      "end": 15.66,
+      "type": "usable_take",
+      "reasoning": "Validates the hater's comment, which creates a curiosity gap. The viewer wonders, 'If you agree, why are you defending your prices?'",
+      "transcript": "Ναι πολύ λογικό μου ακούγεται Κι εγώ με 9 5 ευρώ μαγειρεύω για 5 άτομα"
+    },
+    {
+      "clip_id": "Clip_2",
+      "start": 49.54,
+      "end": 58.22,
+      "type": "usable_take",
+      "reasoning": "This is the core message of the video. He pivots the conversation from 'cost of food' to 'cost of convenience and pleasure' (σαβουριάσεις).",
+      "transcript": "αντικειμενικά είναι τόσο απλό παίρνεις delivery... ο λόγος δεν είναι για να γλυτώσεις λεφτά είναι για να γλυτώσεις το μαγείρμα ή απλά για να σαβουριάσεις"
+    },
+    {
+      "clip_id": "Clip_2",
+      "start": 72.18,
+      "end": 89.28,
+      "type": "usable_take",
+      "reasoning": "Provides highly specific imagery of what the customer is buying: a massive burger, avoiding physical effort, and honoring a cheat day.",
+      "transcript": "ρε φίλε με 9 5 ευρώ πληρώνεις... ότι θα φας εκεί πέρα ένα τριπλό σούπερ... ότι δεν θα χρειαστεί να κουνήσεις τα χέρια σου"
+    },
+    {
+      "clip_id": "Clip_2",
+      "start": 143.3,
+      "end": 150.06,
+      "type": "usable_take",
+      "reasoning": "A serious, slightly provocative truth-bomb. It challenges the viewer's logic directly, fitting the 'provocative' tone perfectly.",
+      "transcript": "Όταν θέλεις να γλιτώσεις λεφτά παίρνεις τα ποδαράκια σου πας στο σούπερ μάρκετ ψωνίζεις... και το φτιάχνεις μόνο στο σπίτι σου"
+    },
+    {
+      "clip_id": "Clip_3",
+      "start": 79.1,
+      "end": 83.3,
+      "type": "usable_take",
+      "reasoning": "The perfect humor injection to end the video. Fulfills the director's note to make James likable despite his aggressive truths.",
+      "transcript": "Ξέρετε πόσο κάνουν αυτές οι κάλτσες Ε έπρεπε να του πουλά 15 ευρώ το μπέργκερ Για να παίρνω κάλτση μόνο"
+    }
+  ],
+  "reasoning": "The selected sequence directly addresses the project summary. It starts by confronting the pricing objection, transitions into a logical and relatable explanation (convenience/tiredness/cheat day over value-for-money), and finishes with a memorable, humorous moment. This creates a high-retention rollercoaster: conflict -> agreement -> paradigm shift -> harsh truth -> comedy.",
+  "full_script": "Εδώ ρε φίλε λέει ένας, με 9.5 ευρώ τρώει για 5 άτομα. Ναι, πολύ λογικό μου ακούγεται. Κι εγώ με 9.5 ευρώ μαγειρεύω για 5 άτομα. Αντικειμενικά είναι τόσο απλό. Παίρνεις delivery... ο λόγος δεν είναι για να γλυτώσεις λεφτά. Είναι για να γλυτώσεις το μαγείρεμα ή απλά για να σαβουριάσεις! Ρε φίλε, με 9.5 ευρώ πληρώνεις ότι θα φας εκεί πέρα ένα τριπλό σούπερ... ότι δεν θα χρειαστεί να κουνήσεις τα χέρια σου. Όταν θέλεις να γλιτώσεις λεφτά, παίρνεις τα ποδαράκια σου, πας στο σούπερ μάρκετ, ψωνίζεις, και το φτιάχνεις μόνος στο σπίτι σου. (Γέλια / Δείχνει τις κάλτσες) Ξέρετε πόσο κάνουν αυτές οι κάλτσες; Έπρεπε να του πουλάω 15 ευρώ το μπέργκερ, για να παίρνω κάλτση μόνο!",
+  "cohesion_notes": "The script flows exceptionally well as a single continuous thought. The transition from Clip 2 (supermarket reality check) to Clip 3 (the socks joke) should be an abrupt, hard cut (J-cut on the laughter if possible). Visually, ensure that during the final line, the b-roll/pan down to his burger-patterned socks is shown, otherwise the joke loses its context. Remove any 'um/uh' or minor stutters (like the repeated 'το' in segment 3) during the final edit to maintain a fast, punchy short-form pace.",
+  "estimated_duration": "42 seconds",
+  "user_instructions": {
+    "name": "James 1",
+    "summary": "in this video, james, superbun's (burger shop) owner is replying to the objection that instead of giving 9.5 euros for one of his burger offers, you can eat for 5 people for this money. his point is that you don't orer burgers for value for money, but to please your stomach.",
+    "tone": "a bit provocative, serious, and some humor for the people to like james wouldnt hurt",
+    "pace": "",
+    "subtitles": "",
+    "additional_notes": ""
+  }
+}

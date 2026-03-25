@@ -1,0 +1,18 @@
+[
+  {
+    "font": "Impact",
+    "font_size": 42,
+    "word_limit": 1,
+    "width_limit": 0.85,
+    "lines": 1,
+    "stroke": "3px #000000",
+    "shadow": "2px 2px 6px rgba(0,0,0,0.8)",
+    "glow": "none",
+    "text_color": "#00ff55",
+    "active_word_color": "#00ff55",
+    "start_animation": "pop_in",
+    "end_animation": "none",
+    "id": "tmpl_1773852899551",
+    "name": "green"
+  }
+]

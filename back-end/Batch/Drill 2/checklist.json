@@ -1,0 +1,10 @@
+{
+    "project_name": "Drill 2",
+    "steps": {
+        "transcribe": "pending",
+        "video_analyzed": "pending",
+        "manifest_built": "done",
+        "classified": "pending",
+        "edited": "pending"
+    }
+}

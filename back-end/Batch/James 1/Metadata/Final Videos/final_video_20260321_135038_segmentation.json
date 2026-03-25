@@ -1,0 +1,1609 @@
+{
+  "video_output": "final_video_20260321_135038_with_subs.mp4",
+  "input_video": "vertical_source_fnlhhplq.mp4",
+  "generated_at": "2026-03-21T13:51:04",
+  "settings": {
+    "font": "Impact",
+    "word_limit": 4,
+    "line_limit": 2,
+    "hard_break_gap_seconds": 0.55,
+    "soft_break_gap_seconds": 0.35,
+    "soft_break_min_words": 2
+  },
+  "segment_count": 41,
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 1.1,
+      "duration_ms": 1100,
+      "text": "Εδώ ρε φίλε λέει",
+      "line_texts": [
+        "Εδώ ρε φίλε λέει"
+      ],
+      "line_word_counts": [
+        4
+      ],
+      "word_count": 4,
+      "words": [
+        {
+          "text": "Εδώ",
+          "start": 0.0,
+          "end": 0.4
+        },
+        {
+          "text": "ρε",
+          "start": 0.4,
+          "end": 0.64
+        },
+        {
+          "text": "φίλε",
+          "start": 0.64,
+          "end": 0.8
+        },
+        {
+          "text": "λέει",
+          "start": 0.8,
+          "end": 1.1
+        }
+      ],
+      "break_after_reasons": [
+        "word_limit:4"
+      ],
+      "next_word_text": "ένας",
+      "next_gap_ms": 0
+    },
+    {
+      "start": 1.1,
+      "end": 2.52,
+      "duration_ms": 1420,
+      "text": "ένας με 9 5",
+      "line_texts": [
+        "ένας με 9 5"
+      ],
+      "line_word_counts": [
+        4
+      ],
+      "word_count": 4,
+      "words": [
+        {
+          "text": "ένας",
+          "start": 1.1,
+          "end": 1.54
+        },
+        {
+          "text": "με",
+          "start": 1.54,
+          "end": 2.08
+        },
+        {
+          "text": "9",
+          "start": 2.08,
+          "end": 2.24
+        },
+        {
+          "text": "5",
+          "start": 2.24,
+          "end": 2.52
+        }
+      ],
+      "break_after_reasons": [
+        "word_limit:4"
+      ],
+      "next_word_text": "ευρώ",
+      "next_gap_ms": 0
+    },
+    {
+      "start": 2.52,
+      "end": 3.26,
+      "duration_ms": 740,
+      "text": "ευρώ τρώει για 5",
+      "line_texts": [
+        "ευρώ τρώει για 5"
+      ],
+      "line_word_counts": [
+        4
+      ],
+      "word_count": 4,
+      "words": [
+        {
+          "text": "ευρώ",
+          "start": 2.52,
+          "end": 2.74
+        },
+        {
+          "text": "τρώει",
+          "start": 2.74,
+          "end": 2.96
+        },
+        {
+          "text": "για",
+          "start": 2.96,
+          "end": 3.1
+        },
+        {
+          "text": "5",
+          "start": 3.1,
+          "end": 3.26
+        }
+      ],
+      "break_after_reasons": [
+        "word_limit:4"
+      ],
+      "next_word_text": "άτομα",
+      "next_gap_ms": 0
+    },
+    {
+      "start": 3.26,
+      "end": 3.56,
+      "duration_ms": 300,
+      "text": "άτομα",
+      "line_texts": [
+        "άτομα"
+      ],
+      "line_word_counts": [
+        1
+      ],
+      "word_count": 1,
+      "words": [
+        {
+          "text": "άτομα",
+          "start": 3.26,
+          "end": 3.56
+        }
+      ],
+      "break_after_reasons": [
+        "edit_cut_boundary"
+      ],
+      "next_word_text": "Ναι",
+      "next_gap_ms": 0
+    },
+    {
+      "start": 3.56,
+      "end": 4.22,
+      "duration_ms": 660,
+      "text": "Ναι πολύ λογικό μου",
+      "line_texts": [
+        "Ναι πολύ λογικό μου"
+      ],
+      "line_word_counts": [
+        4
+      ],
+      "word_count": 4,
+      "words": [
+        {
+          "text": "Ναι",
+          "start": 3.56,
+          "end": 3.62
+        },
+        {
+          "text": "πολύ",
+          "start": 3.82,
+          "end": 3.88
+        },
+        {
+          "text": "λογικό",
+          "start": 3.88,
+          "end": 4.1
+        },
+        {
+          "text": "μου",
+          "start": 4.1,
+          "end": 4.22
+        }
+      ],
+      "break_after_reasons": [
+        "word_limit:4"
+      ],
+      "next_word_text": "ακούγεται",
+      "next_gap_ms": 0
+    },
+    {
+      "start": 4.22,
+      "end": 4.88,
+      "duration_ms": 660,
+      "text": "ακούγεται Κι εγώ και",
+      "line_texts": [
+        "ακούγεται Κι εγώ και"
+      ],
+      "line_word_counts": [
+        4
+      ],
+      "word_count": 4,
+      "words": [
+        {
+          "text": "ακούγεται",
+          "start": 4.22,
+          "end": 4.52
+        },
+        {
+          "text": "Κι",
+          "start": 4.6,
+          "end": 4.68
+        },
+        {
+          "text": "εγώ",
+          "start": 4.68,
+          "end": 4.74
+        },
+        {
+          "text": "και",
+          "start": 4.74,
+          "end": 4.88
+        }
+      ],
+      "break_after_reasons": [
+        "word_limit:4"
+      ],
+      "next_word_text": "με",
+      "next_gap_ms": 0
+    },
+    {
+      "start": 4.88,
+      "end": 5.62,
+      "duration_ms": 740,
+      "text": "με 9 5 ευρώ",
+      "line_texts": [
+        "με 9 5 ευρώ"
+      ],
+      "line_word_counts": [
+        4
+      ],
+      "word_count": 4,
+      "words": [
+        {
+          "text": "με",
+          "start": 4.88,
+          "end": 5.0
+        },
+        {
+          "text": "9",
+          "start": 5.0,
+          "end": 5.14
+        },
+        {
+          "text": "5",
+          "start": 5.14,
+          "end": 5.32
+        },
+        {
+          "text": "ευρώ",
+          "start": 5.32,
+          "end": 5.62
+        }
+      ],
+      "break_after_reasons": [
+        "word_limit:4"
+      ],
+      "next_word_text": "μαγειρεύω",
+      "next_gap_ms": 0
+    },
+    {
+      "start": 5.62,
+      "end": 6.6,
+      "duration_ms": 980,
+      "text": "μαγειρεύω για 5 άτομα",
+      "line_texts": [
+        "μαγειρεύω για 5 άτομα"
+      ],
+      "line_word_counts": [
+        4
+      ],
+      "word_count": 4,
+      "words": [
+        {
+          "text": "μαγειρεύω",
+          "start": 5.62,
+          "end": 6.0
+        },
+        {
+          "text": "για",
+          "start": 6.0,
+          "end": 6.16
+        },
+        {
+          "text": "5",
+          "start": 6.16,
+          "end": 6.32
+        },
+        {
+          "text": "άτομα",
+          "start": 6.32,
+          "end": 6.6
+        }
+      ],
+      "break_after_reasons": [
+        "edit_cut_boundary",
+        "word_limit:4"
+      ],
+      "next_word_text": "αντικειμενικά",
+      "next_gap_ms": 0
+    },
+    {
+      "start": 6.6,
+      "end": 8.12,
+      "duration_ms": 1520,
+      "text": "αντικειμενικά είναι τόσο απλό",
+      "line_texts": [
+        "αντικειμενικά είναι τόσο απλό"
+      ],
+      "line_word_counts": [
+        4
+      ],
+      "word_count": 4,
+      "words": [
+        {
+          "text": "αντικειμενικά",
+          "start": 6.6,
+          "end": 7.2
+        },
+        {
+          "text": "είναι",
+          "start": 7.2,
+          "end": 7.74
+        },
+        {
+          "text": "τόσο",
+          "start": 7.74,
+          "end": 7.94
+        },
+        {
+          "text": "απλό",
+          "start": 7.94,
+          "end": 8.12
+        }
+      ],
+      "break_after_reasons": [
+        "word_limit:4"
+      ],
+      "next_word_text": "παίρνεις",
+      "next_gap_ms": 260
+    },
+    {
+      "start": 8.38,
+      "end": 9.82,
+      "duration_ms": 1440,
+      "text": "παίρνεις delivery από ο",
+      "line_texts": [
+        "παίρνεις delivery από ο"
+      ],
+      "line_word_counts": [
+        4
+      ],
+      "word_count": 4,
+      "words": [
+        {
+          "text": "παίρνεις",
+          "start": 8.38,
+          "end": 8.62
+        },
+        {
+          "text": "delivery",
+          "start": 8.62,
+          "end": 8.98
+        },
+        {
+          "text": "από",
+          "start": 8.98,
+          "end": 9.4
+        },
+        {
+          "text": "ο",
+          "start": 9.4,
+          "end": 9.82
+        }
+      ],
+      "break_after_reasons": [
+        "word_limit:4"
+      ],
+      "next_word_text": "λόγος",
+      "next_gap_ms": 0
+    },
+    {
+      "start": 9.82,
+      "end": 10.96,
+      "duration_ms": 1140,
+      "text": "λόγος που το δεν",
+      "line_texts": [
+        "λόγος που το δεν"
+      ],
+      "line_word_counts": [
+        4
+      ],
+      "word_count": 4,
+      "words": [
+        {
+          "text": "λόγος",
+          "start": 9.82,
+          "end": 9.94
+        },
+        {
+          "text": "που",
+          "start": 9.94,
+          "end": 10.06
+        },
+        {
+          "text": "το",
+          "start": 10.06,
+          "end": 10.56
+        },
+        {
+          "text": "δεν",
+          "start": 10.56,
+          "end": 10.96
+        }
+      ],
+      "break_after_reasons": [
+        "word_limit:4"
+      ],
+      "next_word_text": "είναι",
+      "next_gap_ms": 0
+    },
+    {
+      "start": 10.96,
+      "end": 11.78,
+      "duration_ms": 820,
+      "text": "είναι για να γλυτώσεις",
+      "line_texts": [
+        "είναι για να γλυτώσεις"
+      ],
+      "line_word_counts": [
+        4
+      ],
+      "word_count": 4,
+      "words": [
+        {
+          "text": "είναι",
+          "start": 10.96,
+          "end": 11.16
+        },
+        {
+          "text": "για",
+          "start": 11.16,
+          "end": 11.3
+        },
+        {
+          "text": "να",
+          "start": 11.3,
+          "end": 11.5
+        },
+        {
+          "text": "γλυτώσεις",
+          "start": 11.5,
+          "end": 11.78
+        }
+      ],
+      "break_after_reasons": [
+        "word_limit:4"
+      ],
+      "next_word_text": "λεφτά",
+      "next_gap_ms": 0
+    },
+    {
+      "start": 11.78,
+      "end": 12.74,
+      "duration_ms": 960,
+      "text": "λεφτά είναι για να",
+      "line_texts": [
+        "λεφτά είναι για να"
+      ],
+      "line_word_counts": [
+        4
+      ],
+      "word_count": 4,
+      "words": [
+        {
+          "text": "λεφτά",
+          "start": 11.78,
+          "end": 12.12
+        },
+        {
+          "text": "είναι",
+          "start": 12.12,
+          "end": 12.44
+        },
+        {
+          "text": "για",
+          "start": 12.44,
+          "end": 12.7
+        },
+        {
+          "text": "να",
+          "start": 12.7,
+          "end": 12.74
+        }
+      ],
+      "break_after_reasons": [
+        "word_limit:4"
+      ],
+      "next_word_text": "γλυτώσεις",
+      "next_gap_ms": 0
+    },
+    {
+      "start": 12.74,
+      "end": 14.18,
+      "duration_ms": 1440,
+      "text": "γλυτώσεις το μαγείρμα ή",
+      "line_texts": [
+        "γλυτώσεις το μαγείρμα ή"
+      ],
+      "line_word_counts": [
+        4
+      ],
+      "word_count": 4,
+      "words": [
+        {
+          "text": "γλυτώσεις",
+          "start": 12.74,
+          "end": 13.08
+        },
+        {
+          "text": "το",
+          "start": 13.08,
+          "end": 13.24
+        },
+        {
+          "text": "μαγείρμα",
+          "start": 13.24,
+          "end": 13.68
+        },
+        {
+          "text": "ή",
+          "start": 13.68,
+          "end": 14.18
+        }
+      ],
+      "break_after_reasons": [
+        "word_limit:4"
+      ],
+      "next_word_text": "απλά",
+      "next_gap_ms": 0
+    },
+    {
+      "start": 14.18,
+      "end": 15.28,
+      "duration_ms": 1100,
+      "text": "απλά για να σαβουριάσεις",
+      "line_texts": [
+        "απλά για να σαβουριάσεις"
+      ],
+      "line_word_counts": [
+        4
+      ],
+      "word_count": 4,
+      "words": [
+        {
+          "text": "απλά",
+          "start": 14.18,
+          "end": 14.46
+        },
+        {
+          "text": "για",
+          "start": 14.46,
+          "end": 14.56
+        },
+        {
+          "text": "να",
+          "start": 14.56,
+          "end": 14.64
+        },
+        {
+          "text": "σαβουριάσεις",
+          "start": 14.64,
+          "end": 15.28
+        }
+      ],
+      "break_after_reasons": [
+        "edit_cut_boundary",
+        "word_limit:4"
+      ],
+      "next_word_text": "ρε",
+      "next_gap_ms": 0
+    },
+    {
+      "start": 15.28,
+      "end": 15.86,
+      "duration_ms": 580,
+      "text": "ρε φίλε με 9",
+      "line_texts": [
+        "ρε φίλε με 9"
+      ],
+      "line_word_counts": [
+        4
+      ],
+      "word_count": 4,
+      "words": [
+        {
+          "text": "ρε",
+          "start": 15.28,
+          "end": 15.42
+        },
+        {
+          "text": "φίλε",
+          "start": 15.42,
+          "end": 15.54
+        },
+        {
+          "text": "με",
+          "start": 15.54,
+          "end": 15.68
+        },
+        {
+          "text": "9",
+          "start": 15.68,
+          "end": 15.86
+        }
+      ],
+      "break_after_reasons": [
+        "word_limit:4"
+      ],
+      "next_word_text": "5",
+      "next_gap_ms": 0
+    },
+    {
+      "start": 15.86,
+      "end": 17.62,
+      "duration_ms": 1760,
+      "text": "5 ευρώ πληρώνεις εγώ",
+      "line_texts": [
+        "5 ευρώ πληρώνεις εγώ"
+      ],
+      "line_word_counts": [
+        4
+      ],
+      "word_count": 4,
+      "words": [
+        {
+          "text": "5",
+          "start": 15.86,
+          "end": 16.02
+        },
+        {
+          "text": "ευρώ",
+          "start": 16.02,
+          "end": 16.34
+        },
+        {
+          "text": "πληρώνεις",
+          "start": 16.34,
+          "end": 17.22
+        },
+        {
+          "text": "εγώ",
+          "start": 17.48,
+          "end": 17.62
+        }
+      ],
+      "break_after_reasons": [
+        "word_limit:4"
+      ],
+      "next_word_text": "ότι",
+      "next_gap_ms": 0
+    },
+    {
+      "start": 17.62,
+      "end": 18.4,
+      "duration_ms": 780,
+      "text": "ότι θα φας εκεί",
+      "line_texts": [
+        "ότι θα φας εκεί"
+      ],
+      "line_word_counts": [
+        4
+      ],
+      "word_count": 4,
+      "words": [
+        {
+          "text": "ότι",
+          "start": 17.62,
+          "end": 17.78
+        },
+        {
+          "text": "θα",
+          "start": 17.78,
+          "end": 17.96
+        },
+        {
+          "text": "φας",
+          "start": 17.96,
+          "end": 18.14
+        },
+        {
+          "text": "εκεί",
+          "start": 18.14,
+          "end": 18.4
+        }
+      ],
+      "break_after_reasons": [
+        "word_limit:4"
+      ],
+      "next_word_text": "πέρα",
+      "next_gap_ms": 0
+    },
+    {
+      "start": 18.4,
+      "end": 21.08,
+      "duration_ms": 2680,
+      "text": "πέρα ένα τριπλό σούπερ",
+      "line_texts": [
+        "πέρα ένα τριπλό σούπερ"
+      ],
+      "line_word_counts": [
+        4
+      ],
+      "word_count": 4,
+      "words": [
+        {
+          "text": "πέρα",
+          "start": 18.4,
+          "end": 18.62
+        },
+        {
+          "text": "ένα",
+          "start": 18.62,
+          "end": 19.94
+        },
+        {
+          "text": "τριπλό",
+          "start": 19.94,
+          "end": 20.34
+        },
+        {
+          "text": "σούπερ",
+          "start": 20.34,
+          "end": 21.08
+        }
+      ],
+      "break_after_reasons": [
+        "word_limit:4"
+      ],
+      "next_word_text": "ή",
+      "next_gap_ms": 0
+    },
+    {
+      "start": 21.08,
+      "end": 22.86,
+      "duration_ms": 1780,
+      "text": "ή αν πας λίγο",
+      "line_texts": [
+        "ή αν πας λίγο"
+      ],
+      "line_word_counts": [
+        4
+      ],
+      "word_count": 4,
+      "words": [
+        {
+          "text": "ή",
+          "start": 21.08,
+          "end": 21.62
+        },
+        {
+          "text": "αν",
+          "start": 21.62,
+          "end": 22.44
+        },
+        {
+          "text": "πας",
+          "start": 22.44,
+          "end": 22.62
+        },
+        {
+          "text": "λίγο",
+          "start": 22.62,
+          "end": 22.86
+        }
+      ],
+      "break_after_reasons": [
+        "word_limit:4"
+      ],
+      "next_word_text": "πιο",
+      "next_gap_ms": 0
+    },
+    {
+      "start": 22.86,
+      "end": 23.5,
+      "duration_ms": 640,
+      "text": "πιο πάνω στα 10",
+      "line_texts": [
+        "πιο πάνω στα 10"
+      ],
+      "line_word_counts": [
+        4
+      ],
+      "word_count": 4,
+      "words": [
+        {
+          "text": "πιο",
+          "start": 22.86,
+          "end": 23.0
+        },
+        {
+          "text": "πάνω",
+          "start": 23.0,
+          "end": 23.08
+        },
+        {
+          "text": "στα",
+          "start": 23.08,
+          "end": 23.24
+        },
+        {
+          "text": "10",
+          "start": 23.24,
+          "end": 23.5
+        }
+      ],
+      "break_after_reasons": [
+        "word_limit:4"
+      ],
+      "next_word_text": "50",
+      "next_gap_ms": 0
+    },
+    {
+      "start": 23.5,
+      "end": 24.48,
+      "duration_ms": 980,
+      "text": "50 την προσφορά με",
+      "line_texts": [
+        "50 την προσφορά με"
+      ],
+      "line_word_counts": [
+        4
+      ],
+      "word_count": 4,
+      "words": [
+        {
+          "text": "50",
+          "start": 23.5,
+          "end": 23.76
+        },
+        {
+          "text": "την",
+          "start": 23.76,
+          "end": 23.94
+        },
+        {
+          "text": "προσφορά",
+          "start": 23.94,
+          "end": 24.32
+        },
+        {
+          "text": "με",
+          "start": 24.32,
+          "end": 24.48
+        }
+      ],
+      "break_after_reasons": [
+        "word_limit:4"
+      ],
+      "next_word_text": "τα",
+      "next_gap_ms": 0
+    },
+    {
+      "start": 24.48,
+      "end": 25.44,
+      "duration_ms": 960,
+      "text": "τα δύο μπέρκερ και",
+      "line_texts": [
+        "τα δύο μπέρκερ και"
+      ],
+      "line_word_counts": [
+        4
+      ],
+      "word_count": 4,
+      "words": [
+        {
+          "text": "τα",
+          "start": 24.48,
+          "end": 24.62
+        },
+        {
+          "text": "δύο",
+          "start": 24.62,
+          "end": 24.86
+        },
+        {
+          "text": "μπέρκερ",
+          "start": 24.86,
+          "end": 25.22
+        },
+        {
+          "text": "και",
+          "start": 25.22,
+          "end": 25.44
+        }
+      ],
+      "break_after_reasons": [
+        "word_limit:4"
+      ],
+      "next_word_text": "τις",
+      "next_gap_ms": 0
+    },
+    {
+      "start": 25.44,
+      "end": 27.5,
+      "duration_ms": 2060,
+      "text": "τις πατάτες στο σούπερ",
+      "line_texts": [
+        "τις πατάτες στο σούπερ"
+      ],
+      "line_word_counts": [
+        4
+      ],
+      "word_count": 4,
+      "words": [
+        {
+          "text": "τις",
+          "start": 25.44,
+          "end": 26.6
+        },
+        {
+          "text": "πατάτες",
+          "start": 26.6,
+          "end": 27.06
+        },
+        {
+          "text": "στο",
+          "start": 27.06,
+          "end": 27.28
+        },
+        {
+          "text": "σούπερ",
+          "start": 27.28,
+          "end": 27.5
+        }
+      ],
+      "break_after_reasons": [
+        "word_limit:4"
+      ],
+      "next_word_text": "μπαν",
+      "next_gap_ms": 0
+    },
+    {
+      "start": 27.5,
+      "end": 28.36,
+      "duration_ms": 860,
+      "text": "μπαν δάμπλε χιτ ξέρω",
+      "line_texts": [
+        "μπαν δάμπλε χιτ ξέρω"
+      ],
+      "line_word_counts": [
+        4
+      ],
+      "word_count": 4,
+      "words": [
+        {
+          "text": "μπαν",
+          "start": 27.5,
+          "end": 27.68
+        },
+        {
+          "text": "δάμπλε",
+          "start": 27.68,
+          "end": 27.8
+        },
+        {
+          "text": "χιτ",
+          "start": 27.8,
+          "end": 28.06
+        },
+        {
+          "text": "ξέρω",
+          "start": 28.06,
+          "end": 28.36
+        }
+      ],
+      "break_after_reasons": [
+        "word_limit:4"
+      ],
+      "next_word_text": "εγώ",
+      "next_gap_ms": 0
+    },
+    {
+      "start": 28.36,
+      "end": 29.28,
+      "duration_ms": 920,
+      "text": "εγώ στα 10 90",
+      "line_texts": [
+        "εγώ στα 10 90"
+      ],
+      "line_word_counts": [
+        4
+      ],
+      "word_count": 4,
+      "words": [
+        {
+          "text": "εγώ",
+          "start": 28.36,
+          "end": 28.48
+        },
+        {
+          "text": "στα",
+          "start": 28.48,
+          "end": 28.62
+        },
+        {
+          "text": "10",
+          "start": 28.62,
+          "end": 28.88
+        },
+        {
+          "text": "90",
+          "start": 28.88,
+          "end": 29.28
+        }
+      ],
+      "break_after_reasons": [
+        "word_limit:4"
+      ],
+      "next_word_text": "ότι",
+      "next_gap_ms": 300
+    },
+    {
+      "start": 29.58,
+      "end": 30.68,
+      "duration_ms": 1100,
+      "text": "ότι δεν θα χρειαστεί",
+      "line_texts": [
+        "ότι δεν θα χρειαστεί"
+      ],
+      "line_word_counts": [
+        4
+      ],
+      "word_count": 4,
+      "words": [
+        {
+          "text": "ότι",
+          "start": 29.58,
+          "end": 30.06
+        },
+        {
+          "text": "δεν",
+          "start": 30.06,
+          "end": 30.18
+        },
+        {
+          "text": "θα",
+          "start": 30.18,
+          "end": 30.3
+        },
+        {
+          "text": "χρειαστεί",
+          "start": 30.3,
+          "end": 30.68
+        }
+      ],
+      "break_after_reasons": [
+        "word_limit:4"
+      ],
+      "next_word_text": "να",
+      "next_gap_ms": 0
+    },
+    {
+      "start": 30.68,
+      "end": 32.38,
+      "duration_ms": 1700,
+      "text": "να κουνήσεις τα χέρια",
+      "line_texts": [
+        "να κουνήσεις τα χέρια"
+      ],
+      "line_word_counts": [
+        4
+      ],
+      "word_count": 4,
+      "words": [
+        {
+          "text": "να",
+          "start": 30.68,
+          "end": 30.84
+        },
+        {
+          "text": "κουνήσεις",
+          "start": 30.84,
+          "end": 31.4
+        },
+        {
+          "text": "τα",
+          "start": 31.4,
+          "end": 32.18
+        },
+        {
+          "text": "χέρια",
+          "start": 32.18,
+          "end": 32.38
+        }
+      ],
+      "break_after_reasons": [
+        "edit_cut_boundary",
+        "word_limit:4"
+      ],
+      "next_word_text": "Όταν",
+      "next_gap_ms": 0
+    },
+    {
+      "start": 32.38,
+      "end": 33.04,
+      "duration_ms": 660,
+      "text": "Όταν θέλεις να γλιτώσεις",
+      "line_texts": [
+        "Όταν θέλεις να γλιτώσεις"
+      ],
+      "line_word_counts": [
+        4
+      ],
+      "word_count": 4,
+      "words": [
+        {
+          "text": "Όταν",
+          "start": 32.38,
+          "end": 32.4
+        },
+        {
+          "text": "θέλεις",
+          "start": 32.4,
+          "end": 32.68
+        },
+        {
+          "text": "να",
+          "start": 32.68,
+          "end": 32.8
+        },
+        {
+          "text": "γλιτώσεις",
+          "start": 32.8,
+          "end": 33.04
+        }
+      ],
+      "break_after_reasons": [
+        "word_limit:4"
+      ],
+      "next_word_text": "λεφτά",
+      "next_gap_ms": 0
+    },
+    {
+      "start": 33.04,
+      "end": 34.7,
+      "duration_ms": 1660,
+      "text": "λεφτά παίρνεις τα ποδαράκια",
+      "line_texts": [
+        "λεφτά παίρνεις τα ποδαράκια"
+      ],
+      "line_word_counts": [
+        4
+      ],
+      "word_count": 4,
+      "words": [
+        {
+          "text": "λεφτά",
+          "start": 33.04,
+          "end": 33.46
+        },
+        {
+          "text": "παίρνεις",
+          "start": 33.64,
+          "end": 34.12
+        },
+        {
+          "text": "τα",
+          "start": 34.12,
+          "end": 34.26
+        },
+        {
+          "text": "ποδαράκια",
+          "start": 34.26,
+          "end": 34.7
+        }
+      ],
+      "break_after_reasons": [
+        "word_limit:4"
+      ],
+      "next_word_text": "σου",
+      "next_gap_ms": 0
+    },
+    {
+      "start": 34.7,
+      "end": 35.56,
+      "duration_ms": 860,
+      "text": "σου πας στο σούπερ",
+      "line_texts": [
+        "σου πας στο σούπερ"
+      ],
+      "line_word_counts": [
+        4
+      ],
+      "word_count": 4,
+      "words": [
+        {
+          "text": "σου",
+          "start": 34.7,
+          "end": 34.9
+        },
+        {
+          "text": "πας",
+          "start": 34.9,
+          "end": 35.2
+        },
+        {
+          "text": "στο",
+          "start": 35.2,
+          "end": 35.3
+        },
+        {
+          "text": "σούπερ",
+          "start": 35.3,
+          "end": 35.56
+        }
+      ],
+      "break_after_reasons": [
+        "word_limit:4"
+      ],
+      "next_word_text": "μάρκετ",
+      "next_gap_ms": 0
+    },
+    {
+      "start": 35.56,
+      "end": 36.96,
+      "duration_ms": 1400,
+      "text": "μάρκετ ψωνίζεις ό είναι",
+      "line_texts": [
+        "μάρκετ ψωνίζεις ό είναι"
+      ],
+      "line_word_counts": [
+        4
+      ],
+      "word_count": 4,
+      "words": [
+        {
+          "text": "μάρκετ",
+          "start": 35.56,
+          "end": 36.02
+        },
+        {
+          "text": "ψωνίζεις",
+          "start": 36.18,
+          "end": 36.66
+        },
+        {
+          "text": "ό",
+          "start": 36.66,
+          "end": 36.84
+        },
+        {
+          "text": "είναι",
+          "start": 36.84,
+          "end": 36.96
+        }
+      ],
+      "break_after_reasons": [
+        "word_limit:4"
+      ],
+      "next_word_text": "να",
+      "next_gap_ms": 0
+    },
+    {
+      "start": 36.96,
+      "end": 37.58,
+      "duration_ms": 620,
+      "text": "να ψωνίζεις και το",
+      "line_texts": [
+        "να ψωνίζεις και το"
+      ],
+      "line_word_counts": [
+        4
+      ],
+      "word_count": 4,
+      "words": [
+        {
+          "text": "να",
+          "start": 36.96,
+          "end": 37.08
+        },
+        {
+          "text": "ψωνίζεις",
+          "start": 37.08,
+          "end": 37.38
+        },
+        {
+          "text": "και",
+          "start": 37.38,
+          "end": 37.5
+        },
+        {
+          "text": "το",
+          "start": 37.5,
+          "end": 37.58
+        }
+      ],
+      "break_after_reasons": [
+        "word_limit:4"
+      ],
+      "next_word_text": "φτιάχνεις",
+      "next_gap_ms": 0
+    },
+    {
+      "start": 37.58,
+      "end": 38.54,
+      "duration_ms": 960,
+      "text": "φτιάχνεις μόνο στο σπίτι",
+      "line_texts": [
+        "φτιάχνεις μόνο στο σπίτι"
+      ],
+      "line_word_counts": [
+        4
+      ],
+      "word_count": 4,
+      "words": [
+        {
+          "text": "φτιάχνεις",
+          "start": 37.58,
+          "end": 37.92
+        },
+        {
+          "text": "μόνο",
+          "start": 37.92,
+          "end": 38.14
+        },
+        {
+          "text": "στο",
+          "start": 38.14,
+          "end": 38.26
+        },
+        {
+          "text": "σπίτι",
+          "start": 38.26,
+          "end": 38.54
+        }
+      ],
+      "break_after_reasons": [
+        "word_limit:4"
+      ],
+      "next_word_text": "σου",
+      "next_gap_ms": 0
+    },
+    {
+      "start": 38.54,
+      "end": 39.14,
+      "duration_ms": 600,
+      "text": "σου",
+      "line_texts": [
+        "σου"
+      ],
+      "line_word_counts": [
+        1
+      ],
+      "word_count": 1,
+      "words": [
+        {
+          "text": "σου",
+          "start": 38.54,
+          "end": 39.14
+        }
+      ],
+      "break_after_reasons": [
+        "edit_cut_boundary"
+      ],
+      "next_word_text": "Ξέρετε",
+      "next_gap_ms": 0
+    },
+    {
+      "start": 39.14,
+      "end": 39.9,
+      "duration_ms": 760,
+      "text": "Ξέρετε πόσο κάνουν αυτές",
+      "line_texts": [
+        "Ξέρετε πόσο κάνουν αυτές"
+      ],
+      "line_word_counts": [
+        4
+      ],
+      "word_count": 4,
+      "words": [
+        {
+          "text": "Ξέρετε",
+          "start": 39.14,
+          "end": 39.3
+        },
+        {
+          "text": "πόσο",
+          "start": 39.3,
+          "end": 39.48
+        },
+        {
+          "text": "κάνουν",
+          "start": 39.48,
+          "end": 39.72
+        },
+        {
+          "text": "αυτές",
+          "start": 39.72,
+          "end": 39.9
+        }
+      ],
+      "break_after_reasons": [
+        "word_limit:4"
+      ],
+      "next_word_text": "οι",
+      "next_gap_ms": 0
+    },
+    {
+      "start": 39.9,
+      "end": 40.66,
+      "duration_ms": 760,
+      "text": "οι κάλτσες Ε",
+      "line_texts": [
+        "οι κάλτσες Ε"
+      ],
+      "line_word_counts": [
+        3
+      ],
+      "word_count": 3,
+      "words": [
+        {
+          "text": "οι",
+          "start": 39.9,
+          "end": 40.0
+        },
+        {
+          "text": "κάλτσες",
+          "start": 40.0,
+          "end": 40.3
+        },
+        {
+          "text": "Ε",
+          "start": 40.3,
+          "end": 40.66
+        }
+      ],
+      "break_after_reasons": [
+        "soft_pause_guard:0.400s"
+      ],
+      "next_word_text": "έπρεπε",
+      "next_gap_ms": 400
+    },
+    {
+      "start": 41.06,
+      "end": 41.42,
+      "duration_ms": 360,
+      "text": "έπρεπε να του πουλά",
+      "line_texts": [
+        "έπρεπε να του πουλά"
+      ],
+      "line_word_counts": [
+        4
+      ],
+      "word_count": 4,
+      "words": [
+        {
+          "text": "έπρεπε",
+          "start": 41.06,
+          "end": 41.08
+        },
+        {
+          "text": "να",
+          "start": 41.08,
+          "end": 41.18
+        },
+        {
+          "text": "του",
+          "start": 41.18,
+          "end": 41.28
+        },
+        {
+          "text": "πουλά",
+          "start": 41.28,
+          "end": 41.42
+        }
+      ],
+      "break_after_reasons": [
+        "word_limit:4"
+      ],
+      "next_word_text": "15",
+      "next_gap_ms": 0
+    },
+    {
+      "start": 41.42,
+      "end": 42.28,
+      "duration_ms": 860,
+      "text": "15 ευρώ το μπέργκερ",
+      "line_texts": [
+        "15 ευρώ το μπέργκερ"
+      ],
+      "line_word_counts": [
+        4
+      ],
+      "word_count": 4,
+      "words": [
+        {
+          "text": "15",
+          "start": 41.42,
+          "end": 41.74
+        },
+        {
+          "text": "ευρώ",
+          "start": 41.74,
+          "end": 41.88
+        },
+        {
+          "text": "το",
+          "start": 41.88,
+          "end": 42.0
+        },
+        {
+          "text": "μπέργκερ",
+          "start": 42.0,
+          "end": 42.28
+        }
+      ],
+      "break_after_reasons": [
+        "word_limit:4"
+      ],
+      "next_word_text": "Για",
+      "next_gap_ms": 280
+    },
+    {
+      "start": 42.56,
+      "end": 43.1,
+      "duration_ms": 540,
+      "text": "Για να παίρνω κάλτση",
+      "line_texts": [
+        "Για να παίρνω κάλτση"
+      ],
+      "line_word_counts": [
+        4
+      ],
+      "word_count": 4,
+      "words": [
+        {
+          "text": "Για",
+          "start": 42.56,
+          "end": 42.64
+        },
+        {
+          "text": "να",
+          "start": 42.64,
+          "end": 42.72
+        },
+        {
+          "text": "παίρνω",
+          "start": 42.72,
+          "end": 42.84
+        },
+        {
+          "text": "κάλτση",
+          "start": 42.84,
+          "end": 43.1
+        }
+      ],
+      "break_after_reasons": [
+        "word_limit:4"
+      ],
+      "next_word_text": "μόνο",
+      "next_gap_ms": 0
+    },
+    {
+      "start": 43.1,
+      "end": 43.34,
+      "duration_ms": 240,
+      "text": "μόνο",
+      "line_texts": [
+        "μόνο"
+      ],
+      "line_word_counts": [
+        1
+      ],
+      "word_count": 1,
+      "words": [
+        {
+          "text": "μόνο",
+          "start": 43.1,
+          "end": 43.34
+        }
+      ],
+      "break_after_reasons": [
+        "end_of_transcript"
+      ],
+      "next_word_text": null,
+      "next_gap_ms": null
+    }
+  ]
+}

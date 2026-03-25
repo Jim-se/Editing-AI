@@ -1,0 +1,28 @@
+[
+    {
+        "clip_id": "how_to_go_viral_hook",
+        "overall_context": "Bright, slightly overexposed indoor lighting against a plain white wall and door frame. The subject is a young male with curly hair wearing a black graphic hoodie, presenting a high-energy 'influencer' style hook.",
+        "segments": [
+            {
+                "start": "00:00.000",
+                "end": "00:01.333",
+                "scene_description": "A medium close-up talking head shot centered on the subject against a neutral background.",
+                "visual_action": "Subject starts with hands raised and fingers spread near chest level, moving them downward and clasping his hands together as he completes the sentence.",
+                "content_type": "talking head",
+                "eye_behavior": "Locked onto lens with direct, engaging eye contact.",
+                "distance_from_camera": "Medium close-up, framing from the mid-chest up.",
+                "emotion_on_face": "Confident and energetic with an expressive mouth and alert eyes.",
+                "technical_notes": {
+                    "focus_state": "Sharp on the subject's face, though the image has a slightly hazy/overexposed quality.",
+                    "camera_feel": "Stable, likely a fixed tripod setup.",
+                    "composition": "Centered framing with standard headroom for vertical social media content."
+                },
+                "performance": {
+                    "vocal_prep": "Subject begins speaking immediately at the start of the frame.",
+                    "energy_and_tone": "High-octane, punchy delivery designed to hook viewers quickly.",
+                    "transcript_summary": "How to make your video go viral."
+                }
+            }
+        ]
+    }
+]

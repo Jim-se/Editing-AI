@@ -1,0 +1,37 @@
+﻿Loading template from y:\Projects\AI Editor\back-end\Code\3)Edit\Subtitles\pycaps.template.json...
+python : Traceback (most rece
+nt call last):
+At line:1 char:1
++ python "y:\Projects\AI Edit
+or\back-end\Code\3)Edit\4)add
+_subs.py" Jam ...
++ ~~~~~~~~~~~~~~~~~~~~~~~~~~~
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+~~~~~~~~~~~~~
+    + CategoryInfo           
+   : NotSpecified: (Traceba  
+  ck (most recent call las   
+ t)::String) [], RemoteEx    
+ception
+    + FullyQualifiedErrorId  
+   : NativeCommandError
+ 
+  File "y:\Projects\AI Editor
+\back-end\Code\3)Edit\4)add_s
+ubs.py", line 56, in <module>
+    builder.with_input_video(
+input_video)
+    ~~~~~~~~~~~~~~~~~~~~~~~~^
+^^^^^^^^^^^^
+  File "C:\Users\dkaps\AppDat
+a\Roaming\Python\Python313\si
+te-packages\pycaps\pipeline\c
+aps_pipeline_builder.py", lin
+e 22, in with_input_video
+    raise ValueError(f"Input 
+video file not found: {input_
+video_path}")
+ValueError: Input video file 
+not found: y:\Projects\AI Edi
+tor\back-end\Batch\James\Meta
+data\final_video.mp4

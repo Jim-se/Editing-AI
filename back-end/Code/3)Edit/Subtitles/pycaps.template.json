@@ -1,0 +1,32 @@
+{
+    "css": "style.css",
+    "layout": {
+        "x_words_space": 12,
+        "max_number_of_lines": 1,
+        "vertical_align": {
+            "align": "bottom",
+            "offset": -0.25
+        }
+    },
+    "splitters": [
+        {
+            "type": "limit_by_words",
+            "limit": 3
+        }
+    ],
+    "effects": [
+        {
+            "type": "remove_punctuation_marks",
+            "punctuation_marks": [
+                ".",
+                ",",
+                "!",
+                "?"
+            ],
+            "exception_marks": []
+        }
+    ],
+    "animations": [],
+    "sound_effects": [],
+    "whisper": null
+}

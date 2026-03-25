@@ -1,0 +1,48 @@
+[
+    {
+        "clip_id": "viral_energy_tip",
+        "overall_context": "Indoor setting with flat, bright lighting. The subject is wearing a black 'EUPHORIA' graphic hoodie. The room acoustics are dry, and the background is a simple white wall with a door frame visible.",
+        "segments": [
+            {
+                "start": "00:00.000",
+                "end": "00:01.000",
+                "scene_description": "Introductory moment where the subject is preparing his hands and aligning his posture for the delivery.",
+                "visual_action": "Subject is gesturing with open palms towards the camera, nodding slightly to establish a rhythm before speaking.",
+                "content_type": "talking head",
+                "eye_behavior": "Locked onto lens with an inviting expression.",
+                "distance_from_camera": "Medium close-up, shoulders and chest visible.",
+                "emotion_on_face": "Focused and welcoming with a neutral-to-positive expression.",
+                "technical_notes": {
+                    "focus_state": "Crisp on the face and hoodie text.",
+                    "camera_feel": "Stable handheld or slightly vibrating tripod mount.",
+                    "composition": "Centered, slightly low angle."
+                },
+                "performance": {
+                    "vocal_prep": "Mouth opens at 00:00.8 in preparation for the first syllable.",
+                    "energy_and_tone": "Engaging and expectant.",
+                    "transcript_summary": "Initial silence and hand preparation."
+                }
+            },
+            {
+                "start": "00:01.000",
+                "end": "00:04.280",
+                "scene_description": "Subject delivers a direct tip regarding video virality.",
+                "visual_action": "Subject uses expressive hand movements, moving palms outward and upward to emphasize the word 'energy'. He maintains a steady head position while speaking.",
+                "content_type": "talking head",
+                "eye_behavior": "Piercing direct eye contact maintained throughout the entire delivery.",
+                "distance_from_camera": "Medium close-up.",
+                "emotion_on_face": "Confident and authoritative yet energetic.",
+                "technical_notes": {
+                    "focus_state": "Sharp on eyes; slight motion blur on hands during fast gestures.",
+                    "camera_feel": "Stable.",
+                    "composition": "Centered framing with a small amount of headroom."
+                },
+                "performance": {
+                    "vocal_prep": "First word 'One' begins clearly at 00:01.0.",
+                    "energy_and_tone": "High-octane, instructional delivery with emphasis on the final word.",
+                    "transcript_summary": "One thing that you have to do for your video to go viral is have a lot of energy."
+                }
+            }
+        ]
+    }
+]

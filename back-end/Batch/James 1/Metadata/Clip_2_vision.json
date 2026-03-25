@@ -1,0 +1,148 @@
+[
+    {
+        "clip_id": "chef_delivery_rant_01",
+        "overall_context": "Indoor setting with a white faux-brick wall. The subject is a bald man with a well-groomed grey beard and extensive tattoos on both forearms, wearing a professional black chef's jacket. He is seated at a light-colored wooden table. Lighting is bright and consistent, likely natural or softbox studio lighting.",
+        "segments": [
+            {
+                "start": "00:00.000",
+                "end": "00:06.900",
+                "scene_description": "Medium-up talking head shot of the chef sitting at a table.",
+                "visual_action": "Subject listens to an off-camera question, nodding slightly, then begins to speak while keeping his hands clasped on the table.",
+                "content_type": "talking head",
+                "eye_behavior": "Gaze alternates between the lens and slightly off-camera towards the interviewer.",
+                "distance_from_camera": "Medium close-up",
+                "emotion_on_face": "Attentive and composed",
+                "technical_notes": {
+                    "focus_state": "Crisp on facial features",
+                    "camera_feel": "Stable tripod",
+                    "composition": "Centered framing with the subject filling the middle two-thirds of the vertical frame."
+                },
+                "performance": {
+                    "vocal_prep": "Takes a quick breath at 00:00.4 before responding.",
+                    "energy_and_tone": "Calm, conversational, and authoritative.",
+                    "transcript_summary": "He agrees with a comment about eating pasta for a week on 10 euros."
+                }
+            },
+            {
+                "start": "00:06.900",
+                "end": "00:20.500",
+                "scene_description": "Same setup, subject continues speaking with more hand gestures.",
+                "visual_action": "Subject unclasps hands to emphasize points, moving them over the table before resting them back down.",
+                "content_type": "talking head",
+                "eye_behavior": "Maintains steady eye contact with the interviewer off-camera.",
+                "distance_from_camera": "Medium close-up",
+                "emotion_on_face": "Reflective and sincere",
+                "technical_notes": {
+                    "focus_state": "Sharp",
+                    "camera_feel": "Fixed",
+                    "composition": "Centered"
+                },
+                "performance": {
+                    "vocal_prep": "Continuous speech with natural pauses.",
+                    "energy_and_tone": "Relatable and anecdotal.",
+                    "transcript_summary": "Shares personal experience of eating pasta for long periods to save money when he was struggling."
+                }
+            },
+            {
+                "start": "00:20.500",
+                "end": "00:41.800",
+                "scene_description": "The chef explains the logic of delivery pricing.",
+                "visual_action": "Gestures with open palms to demonstrate logical reasoning.",
+                "content_type": "talking head",
+                "eye_behavior": "Locked on the interviewer, occasionally glancing at the lens for emphasis.",
+                "distance_from_camera": "Medium close-up",
+                "emotion_on_face": "Serious and clarifying",
+                "technical_notes": {
+                    "focus_state": "Crisp",
+                    "camera_feel": "Stable",
+                    "composition": "Centered"
+                },
+                "performance": {
+                    "vocal_prep": "Clear articulation.",
+                    "energy_and_tone": "Direct and logical.",
+                    "transcript_summary": "Argues that ordering delivery doesn't necessarily mean you have to overpay or lose your bank balance."
+                }
+            },
+            {
+                "start": "00:41.800",
+                "end": "01:05.400",
+                "scene_description": "The chef explains the core reason people order food.",
+                "visual_action": "Leans slightly forward to emphasize his point about the purpose of delivery.",
+                "content_type": "talking head",
+                "eye_behavior": "Intense gaze towards the lens/interviewer.",
+                "distance_from_camera": "Medium close-up",
+                "emotion_on_face": "Assertive and expert",
+                "technical_notes": {
+                    "focus_state": "Sharp",
+                    "camera_feel": "Stable",
+                    "composition": "Centered"
+                },
+                "performance": {
+                    "vocal_prep": "Short pause for effect at 00:50.1.",
+                    "energy_and_tone": "Informative and debunking common myths.",
+                    "transcript_summary": "States that the reason for delivery is to save time on cooking or to enjoy a 'cheat day,' not to save money."
+                }
+            },
+            {
+                "start": "01:05.400",
+                "end": "01:45.900",
+                "scene_description": "Subject discusses specific price points for meals like burgers.",
+                "visual_action": "Uses hands to 'list' items in the air, mimicking a menu selection process.",
+                "content_type": "talking head",
+                "eye_behavior": "Scanning slightly as if visualizing a menu.",
+                "distance_from_camera": "Medium close-up",
+                "emotion_on_face": "Practical and analytical",
+                "technical_notes": {
+                    "focus_state": "Crisp on eyes and tattoos",
+                    "camera_feel": "Stable",
+                    "composition": "Centered"
+                },
+                "performance": {
+                    "vocal_prep": "Rapid-fire listing of prices (9.50, 10.90).",
+                    "energy_and_tone": "High-energy, fast-paced delivery.",
+                    "transcript_summary": "Breaks down the costs of various meal deals and why they are convenient for the consumer."
+                }
+            },
+            {
+                "start": "01:45.900",
+                "end": "02:14.600",
+                "scene_description": "The chef shifts to the business side of food costs.",
+                "visual_action": "Shrugs shoulders and uses a 'so-what' gesture with his hands.",
+                "content_type": "talking head",
+                "eye_behavior": "Steady connection with the off-camera interviewer.",
+                "distance_from_camera": "Medium close-up",
+                "emotion_on_face": "Pragmatic",
+                "technical_notes": {
+                    "focus_state": "Sharp",
+                    "camera_feel": "Stable",
+                    "composition": "Centered"
+                },
+                "performance": {
+                    "vocal_prep": "Deeper tone used for emphasis.",
+                    "energy_and_tone": "Matter-of-fact.",
+                    "transcript_summary": "Mentions that businesses have costs like food, electricity, and labor that justify the prices."
+                }
+            },
+            {
+                "start": "02:14.600",
+                "end": "02:30.400",
+                "scene_description": "Final closing remarks.",
+                "visual_action": "Clasps hands back together on the table, signaling the end of his point.",
+                "content_type": "talking head",
+                "eye_behavior": "Direct eye contact for the final summary.",
+                "distance_from_camera": "Medium close-up",
+                "emotion_on_face": "Decisive",
+                "technical_notes": {
+                    "focus_state": "Crisp",
+                    "camera_feel": "Stable",
+                    "composition": "Centered"
+                },
+                "performance": {
+                    "vocal_prep": "Clear final exhale.",
+                    "energy_and_tone": "Firm and concluding.",
+                    "transcript_summary": "Concludes that if you really want to save money, you should just go to the supermarket and cook for yourself."
+                }
+            }
+        ]
+    }
+]

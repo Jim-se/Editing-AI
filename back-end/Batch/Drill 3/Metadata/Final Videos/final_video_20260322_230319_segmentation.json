@@ -1,0 +1,252 @@
+{
+  "video_output": "final_video_20260322_230319_with_subs.mp4",
+  "input_video": "vertical_source_cco7j5n5.mp4",
+  "generated_at": "2026-03-22T23:06:19",
+  "settings": {
+    "font": "Impact",
+    "word_limit": 3,
+    "line_limit": 2,
+    "hard_break_gap_seconds": 0.55,
+    "soft_break_gap_seconds": 0.35,
+    "soft_break_min_words": 2
+  },
+  "segment_count": 7,
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 0.92,
+      "duration_ms": 920,
+      "text": "πως να κάνεις",
+      "line_texts": [
+        "πως να κάνεις"
+      ],
+      "line_word_counts": [
+        3
+      ],
+      "word_count": 3,
+      "words": [
+        {
+          "text": "πως",
+          "start": 0.0,
+          "end": 0.58
+        },
+        {
+          "text": "να",
+          "start": 0.58,
+          "end": 0.86
+        },
+        {
+          "text": "κάνεις",
+          "start": 0.86,
+          "end": 0.92
+        }
+      ],
+      "break_after_reasons": [
+        "word_limit:3"
+      ],
+      "next_word_text": "το",
+      "next_gap_ms": 0
+    },
+    {
+      "start": 0.92,
+      "end": 1.72,
+      "duration_ms": 800,
+      "text": "το βίντεο να",
+      "line_texts": [
+        "το βίντεο να"
+      ],
+      "line_word_counts": [
+        3
+      ],
+      "word_count": 3,
+      "words": [
+        {
+          "text": "το",
+          "start": 0.92,
+          "end": 1.02
+        },
+        {
+          "text": "βίντεο",
+          "start": 1.02,
+          "end": 1.44
+        },
+        {
+          "text": "να",
+          "start": 1.44,
+          "end": 1.72
+        }
+      ],
+      "break_after_reasons": [
+        "word_limit:3"
+      ],
+      "next_word_text": "πανεπιστωτικό",
+      "next_gap_ms": 0
+    },
+    {
+      "start": 1.72,
+      "end": 1.94,
+      "duration_ms": 220,
+      "text": "πανεπιστωτικό",
+      "line_texts": [
+        "πανεπιστωτικό"
+      ],
+      "line_word_counts": [
+        1
+      ],
+      "word_count": 1,
+      "words": [
+        {
+          "text": "πανεπιστωτικό",
+          "start": 1.72,
+          "end": 1.94
+        }
+      ],
+      "break_after_reasons": [
+        "edit_cut_boundary"
+      ],
+      "next_word_text": "Το",
+      "next_gap_ms": 0
+    },
+    {
+      "start": 1.94,
+      "end": 3.06,
+      "duration_ms": 1120,
+      "text": "Το καλύτερο πράγμα",
+      "line_texts": [
+        "Το καλύτερο πράγμα"
+      ],
+      "line_word_counts": [
+        3
+      ],
+      "word_count": 3,
+      "words": [
+        {
+          "text": "Το",
+          "start": 1.94,
+          "end": 2.32
+        },
+        {
+          "text": "καλύτερο",
+          "start": 2.32,
+          "end": 2.6
+        },
+        {
+          "text": "πράγμα",
+          "start": 2.6,
+          "end": 3.06
+        }
+      ],
+      "break_after_reasons": [
+        "edit_cut_boundary",
+        "word_limit:3"
+      ],
+      "next_word_text": "το",
+      "next_gap_ms": 0
+    },
+    {
+      "start": 3.06,
+      "end": 3.7,
+      "duration_ms": 640,
+      "text": "το βίντεο να",
+      "line_texts": [
+        "το βίντεο να"
+      ],
+      "line_word_counts": [
+        3
+      ],
+      "word_count": 3,
+      "words": [
+        {
+          "text": "το",
+          "start": 3.06,
+          "end": 3.18
+        },
+        {
+          "text": "βίντεο",
+          "start": 3.18,
+          "end": 3.54
+        },
+        {
+          "text": "να",
+          "start": 3.54,
+          "end": 3.7
+        }
+      ],
+      "break_after_reasons": [
+        "word_limit:3"
+      ],
+      "next_word_text": "πηγαίνει",
+      "next_gap_ms": 0
+    },
+    {
+      "start": 3.7,
+      "end": 4.44,
+      "duration_ms": 740,
+      "text": "πηγαίνει βαρύ είναι",
+      "line_texts": [
+        "πηγαίνει βαρύ είναι"
+      ],
+      "line_word_counts": [
+        3
+      ],
+      "word_count": 3,
+      "words": [
+        {
+          "text": "πηγαίνει",
+          "start": 3.7,
+          "end": 3.84
+        },
+        {
+          "text": "βαρύ",
+          "start": 3.84,
+          "end": 4.18
+        },
+        {
+          "text": "είναι",
+          "start": 4.18,
+          "end": 4.44
+        }
+      ],
+      "break_after_reasons": [
+        "word_limit:3"
+      ],
+      "next_word_text": "να",
+      "next_gap_ms": 0
+    },
+    {
+      "start": 4.44,
+      "end": 5.36,
+      "duration_ms": 920,
+      "text": "να πολλή ενέργεια",
+      "line_texts": [
+        "να πολλή ενέργεια"
+      ],
+      "line_word_counts": [
+        3
+      ],
+      "word_count": 3,
+      "words": [
+        {
+          "text": "να",
+          "start": 4.44,
+          "end": 4.7
+        },
+        {
+          "text": "πολλή",
+          "start": 4.7,
+          "end": 5.02
+        },
+        {
+          "text": "ενέργεια",
+          "start": 5.02,
+          "end": 5.36
+        }
+      ],
+      "break_after_reasons": [
+        "end_of_transcript"
+      ],
+      "next_word_text": null,
+      "next_gap_ms": null
+    }
+  ]
+}

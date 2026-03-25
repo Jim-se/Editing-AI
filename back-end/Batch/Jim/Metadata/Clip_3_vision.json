@@ -1,0 +1,166 @@
+{
+    "clip_id": "going_viral_hook_takes",
+    "overall_context": "Indoor setting with white walls and a simple door frame. Subject is a young man with curly brown hair wearing a black graphic hoodie. The video is captured in a vertical orientation but presented sideways. Lighting is neutral and frontal.",
+    "segments": [
+        {
+            "start": "00:00.000",
+            "end": "00:04.500",
+            "scene_description": "Subject speaking directly to camera in a close-up shot.",
+            "visual_action": "Subject starts with hands near his face, then clasps them under his chin while speaking.",
+            "content_type": "talking head",
+            "eye_behavior": "Locked onto lens",
+            "distance_from_camera": "Close-up",
+            "emotion_on_face": "Serious and instructional",
+            "technical_notes": {
+                "focus_state": "Crisp on eyes",
+                "camera_feel": "Slight handheld jitter",
+                "composition": "Centered close-up, subject rotated 90 degrees"
+            },
+            "performance": {
+                "vocal_prep": "First word begins at 00:00.0",
+                "energy_and_tone": "Informative and deliberate",
+                "transcript_summary": "No, the second thing you have to do for your video to go viral is to use a strong hook."
+            }
+        },
+        {
+            "start": "00:04.500",
+            "end": "00:06.800",
+            "scene_description": "Subject resets for the next take.",
+            "visual_action": "Subject lowers his hands, adjusts his hair with both hands, and looks down away from the camera.",
+            "content_type": "physical reset",
+            "eye_behavior": "Looking down at the floor",
+            "distance_from_camera": "Close-up",
+            "emotion_on_face": "Neutral and focused",
+            "technical_notes": {
+                "focus_state": "Sharp",
+                "camera_feel": "Handheld sway",
+                "composition": "Centered"
+            },
+            "performance": {
+                "vocal_prep": "Silent reset",
+                "energy_and_tone": "Quiet preparation",
+                "transcript_summary": "N/A"
+            }
+        },
+        {
+            "start": "00:06.800",
+            "end": "00:13.800",
+            "scene_description": "Second attempt at the line.",
+            "visual_action": "Subject uses his right hand to point towards the camera rhythmically as he speaks.",
+            "content_type": "talking head",
+            "eye_behavior": "Direct eye contact with lens",
+            "distance_from_camera": "Close-up",
+            "emotion_on_face": "Determined and energetic",
+            "technical_notes": {
+                "focus_state": "Crisp",
+                "camera_feel": "Jittery handheld",
+                "composition": "Centered close-up"
+            },
+            "performance": {
+                "vocal_prep": "Sharp inhale before speaking",
+                "energy_and_tone": "Engaging and fast-paced",
+                "transcript_summary": "Now the second thing you have to do for your video to go viral is to use a strong hook."
+            }
+        },
+        {
+            "start": "00:13.800",
+            "end": "00:21.800",
+            "scene_description": "Subject flubs lines and rehearses variations.",
+            "visual_action": "Subject shakes his head in frustration, looks away to the side, and gestures dismissively while whispering to himself.",
+            "content_type": "candid reaction",
+            "eye_behavior": "Eyes darting around, avoids lens",
+            "distance_from_camera": "Close-up",
+            "emotion_on_face": "Slight frustration and deep concentration",
+            "technical_notes": {
+                "focus_state": "Consistent focus",
+                "camera_feel": "Handheld",
+                "composition": "Centered"
+            },
+            "performance": {
+                "vocal_prep": "Mumbling resets at 00:14.2",
+                "energy_and_tone": "Frustrated mumbling",
+                "transcript_summary": "Mumbled resets and rehearsal: 'No, no, no... now the next thing you gotta do... is use a strong, strong hook.'"
+            }
+        },
+        {
+            "start": "00:21.800",
+            "end": "00:28.600",
+            "scene_description": "Extended silent reset and mental preparation.",
+            "visual_action": "Subject rubs his chin, then his eyes and forehead, looking downward while collecting his thoughts.",
+            "content_type": "physical reset",
+            "eye_behavior": "Looking down, eyes closed briefly",
+            "distance_from_camera": "Close-up",
+            "emotion_on_face": "Pensive",
+            "technical_notes": {
+                "focus_state": "Sharp on subject",
+                "camera_feel": "Handheld jitters",
+                "composition": "Centered"
+            },
+            "performance": {
+                "vocal_prep": "Silence",
+                "energy_and_tone": "Quiet rehearsal",
+                "transcript_summary": "N/A"
+            }
+        },
+        {
+            "start": "00:28.600",
+            "end": "00:34.500",
+            "scene_description": "Another take of the tip.",
+            "visual_action": "Subject points towards the camera lens with his index finger while delivering the line.",
+            "content_type": "talking head",
+            "eye_behavior": "Locked onto lens",
+            "distance_from_camera": "Close-up",
+            "emotion_on_face": "Persuasive",
+            "technical_notes": {
+                "focus_state": "Crisp on eyes",
+                "camera_feel": "Stable handheld",
+                "composition": "Centered close-up"
+            },
+            "performance": {
+                "vocal_prep": "First word begins at 00:29.1",
+                "energy_and_tone": "Slightly hesitant delivery",
+                "transcript_summary": "Now for your video to go viral, what you have to like do is use a strong hook."
+            }
+        },
+        {
+            "start": "00:34.500",
+            "end": "00:39.500",
+            "scene_description": "Clean and confident take.",
+            "visual_action": "Subject uses strong hand gestures, pointing at the camera on key words.",
+            "content_type": "talking head",
+            "eye_behavior": "Piercing direct eye contact",
+            "distance_from_camera": "Close-up",
+            "emotion_on_face": "Confident and authoritative",
+            "technical_notes": {
+                "focus_state": "Sharp",
+                "camera_feel": "Handheld",
+                "composition": "Centered"
+            },
+            "performance": {
+                "vocal_prep": "Immediate start",
+                "energy_and_tone": "High-octane delivery",
+                "transcript_summary": "Now for your video to go viral, what you have to do is use a strong hook."
+            }
+        },
+        {
+            "start": "00:39.500",
+            "end": "00:44.800",
+            "scene_description": "Final take of the sequence.",
+            "visual_action": "Subject gestures with palms up then points directly at the lens.",
+            "content_type": "talking head",
+            "eye_behavior": "Locked onto lens",
+            "distance_from_camera": "Close-up",
+            "emotion_on_face": "High energy",
+            "technical_notes": {
+                "focus_state": "Crisp",
+                "camera_feel": "Stable handheld",
+                "composition": "Centered close-up"
+            },
+            "performance": {
+                "vocal_prep": "First word at 00:39.7",
+                "energy_and_tone": "Punchy and professional",
+                "transcript_summary": "Now for your video to go viral, what you have to do is use a strong hook."
+            }
+        }
+    ]
+}

@@ -1,0 +1,126 @@
+{
+    "clip_id": "short_form_viral_tips_raw",
+    "overall_context": "Indoor setting with flat white walls. Subject is a young male with curly hair wearing a black graphic hoodie. The video is recorded in landscape orientation but the subject is positioned horizontally, requiring a 90-degree rotation for vertical platforms. Lighting is bright and even.",
+    "segments": [
+        {
+            "start": "00:00.000",
+            "end": "00:06.500",
+            "scene_description": "Subject sits in front of the camera, preparing to speak.",
+            "visual_action": "Subject looks directly into the lens, adjusts his posture slightly, and moistens his lips before starting.",
+            "content_type": "physical reset",
+            "eye_behavior": "Locked onto lens with an expectant gaze.",
+            "distance_from_camera": "Medium close-up",
+            "emotion_on_face": "Neutral and focused",
+            "technical_notes": {
+                "focus_state": "Sharp on the subject's face",
+                "camera_feel": "Handheld/Unstable mounting",
+                "composition": "Sideways orientation, subject filling the horizontal center."
+            },
+            "performance": {
+                "vocal_prep": "Audible breath at 00:02.0",
+                "energy_and_tone": "Calm and prepared",
+                "transcript_summary": "Silent preparation."
+            }
+        },
+        {
+            "start": "00:06.500",
+            "end": "00:25.500",
+            "scene_description": "First take of the instructional content.",
+            "visual_action": "Subject speaks to the camera, gesturing slightly with his head. He repeats the core sentence twice to get the delivery right.",
+            "content_type": "talking head",
+            "eye_behavior": "Direct eye contact, blinking naturally.",
+            "distance_from_camera": "Medium close-up",
+            "emotion_on_face": "Serious, instructional",
+            "technical_notes": {
+                "focus_state": "Consistent focus",
+                "camera_feel": "Slight handheld shake",
+                "composition": "Centered horizontally (landscape view)."
+            },
+            "performance": {
+                "vocal_prep": "Starts speaking immediately at 00:06.8",
+                "energy_and_tone": "Informative and measured",
+                "transcript_summary": "Now for the video to go viral... the third thing you gotta do... is to make people like it."
+            }
+        },
+        {
+            "start": "00:25.500",
+            "end": "00:44.000",
+            "scene_description": "Second take with more emphasis and additional detail.",
+            "visual_action": "Subject leans in slightly, delivering a more energetic version of the previous line and adding a 'double tap' instruction.",
+            "content_type": "talking head",
+            "eye_behavior": "Intense direct eye contact.",
+            "distance_from_camera": "Medium close-up",
+            "emotion_on_face": "Confident and engaging",
+            "technical_notes": {
+                "focus_state": "Crisp",
+                "camera_feel": "Steady",
+                "composition": "Centered horizontally."
+            },
+            "performance": {
+                "vocal_prep": "Quick reset breath at 00:25.6",
+                "energy_and_tone": "Higher energy, persuasive",
+                "transcript_summary": "The third thing you gotta do is make people actually like it. And by liking I mean double tap it."
+            }
+        },
+        {
+            "start": "00:44.000",
+            "end": "00:58.500",
+            "scene_description": "Transition and grooming period.",
+            "visual_action": "Subject hums a melody while using both hands to adjust and fluff his curly hair. He looks away from the lens momentarily.",
+            "content_type": "candid reaction / reset",
+            "eye_behavior": "Darting around, not focused on lens.",
+            "distance_from_camera": "Medium close-up",
+            "emotion_on_face": "Playful, relaxed",
+            "technical_notes": {
+                "focus_state": "Softens slightly during fast hand movements",
+                "camera_feel": "Shaky handheld",
+                "composition": "Subject centered."
+            },
+            "performance": {
+                "vocal_prep": "Humming starts at 00:45.0",
+                "energy_and_tone": "Casual and melodic",
+                "transcript_summary": "Musical humming and resetting posture."
+            }
+        },
+        {
+            "start": "00:58.500",
+            "end": "01:21.000",
+            "scene_description": "Failed take and self-critique.",
+            "visual_action": "Subject starts a line, stops in frustration, rubs his face and nose, and mumbles instructions to himself/the editor.",
+            "content_type": "physical reset",
+            "eye_behavior": "Looking down and away in frustration.",
+            "distance_from_camera": "Medium close-up",
+            "emotion_on_face": "Frustrated, annoyed with self",
+            "technical_notes": {
+                "focus_state": "Maintained",
+                "camera_feel": "Unstable",
+                "composition": "Subject moves in and out of tight framing."
+            },
+            "performance": {
+                "vocal_prep": "False start at 00:59.0",
+                "energy_and_tone": "Mumbling, self-deprecating",
+                "transcript_summary": "Aborted take: 'If you want your video to go viral... don't put that shit on, cut that shit.'"
+            }
+        },
+        {
+            "start": "01:21.000",
+            "end": "01:44.640",
+            "scene_description": "Recording multiple variations of the Call to Action (CTA).",
+            "visual_action": "Subject tries several iterations of a closing line, using hand gestures to emphasize the 'like' action.",
+            "content_type": "talking head",
+            "eye_behavior": "Pinned to the lens for each 'take'.",
+            "distance_from_camera": "Close-up",
+            "emotion_on_face": "Professional, friendly",
+            "technical_notes": {
+                "focus_state": "Sharp",
+                "camera_feel": "Relatively stable",
+                "composition": "Tight framing on face and upper chest."
+            },
+            "performance": {
+                "vocal_prep": "Clears throat at 01:21.5",
+                "energy_and_tone": "Varying degrees of upbeat energy",
+                "transcript_summary": "Repeated variations of: 'If you found this video helpful, please like it.'"
+            }
+        }
+    ]
+}

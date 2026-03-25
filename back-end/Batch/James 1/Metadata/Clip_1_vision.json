@@ -1,0 +1,86 @@
+{
+    "clip_id": "chef_food_cost_discussion",
+    "overall_context": "Indoor setting with a white brick-patterned wall and a wooden table. The subject is a bald man with a grey beard wearing a black chef's jacket, positioned in a vertical frame. Lighting is bright and even, likely studio lighting or natural window light.",
+    "segments": [
+        {
+            "start": "00:00.000",
+            "end": "00:05.500",
+            "scene_description": "Medium shot of the subject sitting at a wooden table, adjusting himself as he prepares to listen/engage.",
+            "visual_action": "Subject touches his beard, scratches his chin, and adjusts his posture. He shifts his gaze between the camera and a person off-camera.",
+            "content_type": "physical reset",
+            "eye_behavior": "Gaze shifts from the lens to off-camera left, then back to the center.",
+            "distance_from_camera": "Medium shot, waist up.",
+            "emotion_on_face": "Neutral and contemplative.",
+            "technical_notes": {
+                "focus_state": "Sharp on the subject.",
+                "camera_feel": "Static tripod.",
+                "composition": "Centered, vertical framing."
+            },
+            "performance": {
+                "vocal_prep": "Subject is listening; no vocalization yet.",
+                "energy_and_tone": "Calm and relaxed.",
+                "transcript_summary": "Subject is listening to someone off-camera talk about feeding 5 people for 9.5 euros."
+            }
+        },
+        {
+            "start": "00:05.500",
+            "end": "00:21.300",
+            "scene_description": "Subject continues to listen to the off-camera dialogue.",
+            "visual_action": "Subject nods slightly, keeps hands folded on his lap, and blinks slowly while listening intently.",
+            "content_type": "candid reaction",
+            "eye_behavior": "Focused on the person speaking off-camera.",
+            "distance_from_camera": "Medium shot, waist up.",
+            "emotion_on_face": "Attentive and slightly skeptical.",
+            "technical_notes": {
+                "focus_state": "Crisp focus on facial features.",
+                "camera_feel": "Stable.",
+                "composition": "Centered."
+            },
+            "performance": {
+                "vocal_prep": "No vocal prep, primarily listening.",
+                "energy_and_tone": "Passive engagement.",
+                "transcript_summary": "The listener confirms the point about the cost of food."
+            }
+        },
+        {
+            "start": "00:21.300",
+            "end": "00:52.500",
+            "scene_description": "Subject begins speaking and gesturing with his hands.",
+            "visual_action": "Subject uses his fingers to count points, moves his hands in circular motions, and emphasizes his words with hand chops.",
+            "content_type": "talking head",
+            "eye_behavior": "Direct eye contact with the lens and the off-camera speaker.",
+            "distance_from_camera": "Medium shot, waist up.",
+            "emotion_on_face": "Engaged and authoritative.",
+            "technical_notes": {
+                "focus_state": "Sharp.",
+                "camera_feel": "Static.",
+                "composition": "Subject takes up most of the vertical frame."
+            },
+            "performance": {
+                "vocal_prep": "Begins speaking immediately at 00:21.3.",
+                "energy_and_tone": "Educational and conversational. He explains that delivery isn't for saving money, but for when you are tired or lack skill/time.",
+                "transcript_summary": "He discusses why people choose delivery over cooking, citing time, lack of skill, and fatigue as factors rather than cost."
+            }
+        },
+        {
+            "start": "00:52.500",
+            "end": "01:09.000",
+            "scene_description": "Subject concludes his point with more emphatic gestures.",
+            "visual_action": "Subject claps his hands together briefly, makes wider arm movements, and leans forward slightly toward the camera.",
+            "content_type": "talking head",
+            "eye_behavior": "Locked onto the lens for direct connection.",
+            "distance_from_camera": "Medium shot, waist up.",
+            "emotion_on_face": "Convincing and passionate.",
+            "technical_notes": {
+                "focus_state": "Consistent sharpness.",
+                "camera_feel": "Stable.",
+                "composition": "Centered vertical frame."
+            },
+            "performance": {
+                "vocal_prep": "Continuous speech flow.",
+                "energy_and_tone": "High-octane delivery with clear conviction.",
+                "transcript_summary": "He reiterates that even years ago, delivery was never a cheaper option compared to cooking at home like making lentils."
+            }
+        }
+    ]
+}

@@ -1,0 +1,57 @@
+{
+    "tasks": [
+        {
+            "id": "dn5t1gauf",
+            "settings": {
+                "videoType": "talking_head",
+                "pace": "medium",
+                "bRoll": true,
+                "humorLevel": 30,
+                "instructions": "",
+                "script": "",
+                "tone": "professional",
+                "subtitles": {
+                    "enabled": true,
+                    "styleId": "custom",
+                    "customStyle": {
+                        "id": "custom",
+                        "name": "Custom Style",
+                        "font": "Impact",
+                        "inAnimation": "pop_in",
+                        "outAnimation": "none",
+                        "color": "#FFFFFF",
+                        "stroke": "3px #000000",
+                        "shadow": "2px 2px 6px rgba(0,0,0,0.8)",
+                        "wordsPerLine": 3,
+                        "fontSize": 42,
+                        "widthLimit": 0.85,
+                        "lines": 2,
+                        "glow": "none",
+                        "shadowColor": "#000000",
+                        "shadowX": 2,
+                        "shadowY": 2,
+                        "shadowBlur": 6,
+                        "glowColor": "#FFFFFF",
+                        "glowBlur": 0,
+                        "font_size": 42,
+                        "word_limit": 4,
+                        "width_limit": 0.85,
+                        "text_color": "#FFFFFF",
+                        "active_word_color": "#FFFFFF",
+                        "start_animation": "none",
+                        "end_animation": "none",
+                        "yPosition": 0.558,
+                        "isCustom": true
+                    }
+                },
+                "pipelineSteps": {
+                    "transcribe": false,
+                    "classify": false,
+                    "autoEdit": false,
+                    "addSubtitles": true
+                },
+                "language": "el"
+            }
+        }
+    ]
+}

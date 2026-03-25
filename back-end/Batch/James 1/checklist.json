@@ -1,0 +1,10 @@
+{
+    "project_name": "James 1",
+    "steps": {
+        "transcribe": "done",
+        "video_analyzed": "done",
+        "manifest_built": "done",
+        "classified": "pending",
+        "edited": "done"
+    }
+}

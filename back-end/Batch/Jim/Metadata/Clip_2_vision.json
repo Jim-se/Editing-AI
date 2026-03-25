@@ -1,0 +1,126 @@
+{
+    "clip_id": "short_video_viral_tips",
+    "overall_context": "The video is filmed in a room with white walls and a visible doorway. The subject is a young male with curly hair wearing a black hoodie with a white graphic logo. The lighting is soft and neutral, likely from an overhead source. The camera is handheld, resulting in slight movements.",
+    "segments": [
+        {
+            "start": "00:00.000",
+            "end": "00:01.300",
+            "scene_description": "Intro and preparation for the first take.",
+            "visual_action": "Subject shifts his weight, adjusts his posture, and moves his right hand into view while looking at the camera.",
+            "content_type": "physical reset",
+            "eye_behavior": "Locked onto lens, checking framing.",
+            "distance_from_camera": "Close-up",
+            "emotion_on_face": "Neutral and focused.",
+            "technical_notes": {
+                "focus_state": "Crisp on subject's face.",
+                "camera_feel": "Slightly shaky handheld.",
+                "composition": "Centered close-up, significant headroom."
+            },
+            "performance": {
+                "vocal_prep": "Deep breath at 00:00.8.",
+                "energy_and_tone": "Quiet preparation.",
+                "transcript_summary": "No speech."
+            }
+        },
+        {
+            "start": "00:01.300",
+            "end": "00:07.800",
+            "scene_description": "First take of the advice.",
+            "visual_action": "Subject speaks to the camera, using his right hand to emphasize points with a pointing gesture.",
+            "content_type": "talking head",
+            "eye_behavior": "Direct eye contact with the lens.",
+            "distance_from_camera": "Close-up",
+            "emotion_on_face": "Serious and instructional.",
+            "technical_notes": {
+                "focus_state": "Sharp.",
+                "camera_feel": "Handheld, minor movement.",
+                "composition": "Centered close-up."
+            },
+            "performance": {
+                "vocal_prep": "Starts speaking at 00:01.3.",
+                "energy_and_tone": "Measured, instructional tone.",
+                "transcript_summary": "The first thing you gotta do for your video to go viral is have a lot of energy."
+            }
+        },
+        {
+            "start": "00:07.800",
+            "end": "00:13.400",
+            "scene_description": "Second take of the advice.",
+            "visual_action": "Subject repeats the line with a slight variation in wording. His hand gesture becomes more of a rhythmic tap.",
+            "content_type": "talking head",
+            "eye_behavior": "Locked onto lens.",
+            "distance_from_camera": "Close-up",
+            "emotion_on_face": "Concentrated.",
+            "technical_notes": {
+                "focus_state": "Sharp.",
+                "camera_feel": "Steady handheld.",
+                "composition": "Centered close-up."
+            },
+            "performance": {
+                "vocal_prep": "Brief pause, starts at 00:08.2.",
+                "energy_and_tone": "Slightly more conversational.",
+                "transcript_summary": "The best thing to do for your video to go viral is to have a lot of energy."
+            }
+        },
+        {
+            "start": "00:13.400",
+            "end": "00:18.800",
+            "scene_description": "Third take of the advice.",
+            "visual_action": "Subject speaks with more fluid hand motions, rotating his hands to match the flow of the sentence.",
+            "content_type": "talking head",
+            "eye_behavior": "Locked onto lens.",
+            "distance_from_camera": "Close-up",
+            "emotion_on_face": "Confident.",
+            "technical_notes": {
+                "focus_state": "Sharp.",
+                "camera_feel": "Steady handheld.",
+                "composition": "Centered close-up."
+            },
+            "performance": {
+                "vocal_prep": "Quick reset, starts at 00:13.8.",
+                "energy_and_tone": "Higher energy, more expressive.",
+                "transcript_summary": "The best thing to do for your video to go viral is have a lot of energy."
+            }
+        },
+        {
+            "start": "00:18.800",
+            "end": "00:24.000",
+            "scene_description": "Fourth take of the advice with emphasis on the ending.",
+            "visual_action": "Subject delivers the line with a point and a firm gesture on the word 'big'.",
+            "content_type": "talking head",
+            "eye_behavior": "Locked onto lens.",
+            "distance_from_camera": "Close-up",
+            "emotion_on_face": "Determined and emphatic.",
+            "technical_notes": {
+                "focus_state": "Sharp.",
+                "camera_feel": "Steady handheld.",
+                "composition": "Centered close-up."
+            },
+            "performance": {
+                "vocal_prep": "Sharp inhale, starts at 00:19.2.",
+                "energy_and_tone": "High-octane delivery with emphasis on 'big energy'.",
+                "transcript_summary": "The best thing you gotta do for your video to go viral is have big energy."
+            }
+        },
+        {
+            "start": "00:24.000",
+            "end": "00:26.133",
+            "scene_description": "Outro and end of recording.",
+            "visual_action": "Subject finishes speaking, holds his gaze for a second, and then begins to move his hand toward the camera to stop the recording.",
+            "content_type": "physical reset",
+            "eye_behavior": "Direct eye contact, then shifts slightly away.",
+            "distance_from_camera": "Close-up",
+            "emotion_on_face": "Satisfied finish.",
+            "technical_notes": {
+                "focus_state": "Focus shifts slightly as hand moves toward lens.",
+                "camera_feel": "Significant movement at the very end.",
+                "composition": "Close-up."
+            },
+            "performance": {
+                "vocal_prep": "Exhale after final word.",
+                "energy_and_tone": "Relaxing after the take.",
+                "transcript_summary": "No speech."
+            }
+        }
+    ]
+}
