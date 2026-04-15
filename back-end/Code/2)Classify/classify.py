@@ -1,15 +1,34 @@
 import json
-from pathlib import Path
-from google import genai
-from google.genai import types
-
-# --- CONFIG ---
-API_KEY = "AIzaSyAPJZoBEwLpeRpvVEvXTilr35X_A1Ti3NE" 
-client = genai.Client(api_key=API_KEY)
-
-
 import os
 import sys
+from pathlib import Path
+
+from google import genai
+
+
+def load_local_env():
+    project_root = Path(__file__).resolve().parents[3]
+    for candidate in (project_root / ".env.local", project_root / ".env"):
+        if not candidate.exists():
+            continue
+        for raw_line in candidate.read_text(encoding="utf-8").splitlines():
+            line = raw_line.strip()
+            if not line or line.startswith("#") or "=" not in line:
+                continue
+            key, value = line.split("=", 1)
+            key = key.replace("export ", "", 1).strip()
+            value = value.strip().strip('"').strip("'")
+            os.environ.setdefault(key, value)
+
+
+def get_client():
+    api_key = os.environ.get("GEMINI_API_KEY")
+    if not api_key:
+        raise RuntimeError("GEMINI_API_KEY is not set. Add it to .env.local or your shell environment before running this script.")
+    return genai.Client(api_key=api_key)
+
+
+load_local_env()
 
 # Get project name from arg or env
 if len(sys.argv) > 1:
@@ -42,6 +61,7 @@ def is_quota_error(exc: Exception) -> bool:
 
 
 def generate_classification(prompt_text, manifest_data):
+    client = get_client()
     contents = [prompt_text, json.dumps(manifest_data, ensure_ascii=False)]
 
     try:

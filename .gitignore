@@ -7,10 +7,21 @@ yarn-error.log*
 pnpm-debug.log*
 lerna-debug.log*
 
-node_modules
-dist
-dist-ssr
+node_modules/
+dist/
+dist-ssr/
+build/
+
+# Environment files
+.env
+.env.*
+!.env.example
 *.local
+
+# Python caches
+__pycache__/
+*.py[cod]
+*.pyc.*
 
 # Editor directories and files
 .vscode/*
@@ -21,7 +32,12 @@ dist-ssr
 *.ntvs*
 *.njsproj
 *.sln
-# Video files
+# Audio/video assets
+*.mp3
+*.wav
+*.m4a
+*.aac
+*.ogg
 *.mp4
 *.MOV
 *.mov

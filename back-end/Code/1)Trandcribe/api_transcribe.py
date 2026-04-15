@@ -10,6 +10,25 @@ from openai import OpenAI
 
 SCRIPT_DIR = Path(__file__).resolve().parent
 FFMPEG_PATH = SCRIPT_DIR / "ffmpeg.exe"
+
+
+def load_local_env():
+    project_root = Path(__file__).resolve().parents[3]
+    for candidate in (project_root / ".env.local", project_root / ".env"):
+        if not candidate.exists():
+            continue
+        for raw_line in candidate.read_text(encoding="utf-8").splitlines():
+            line = raw_line.strip()
+            if not line or line.startswith("#") or "=" not in line:
+                continue
+            key, value = line.split("=", 1)
+            key = key.replace("export ", "", 1).strip()
+            value = value.strip().strip('"').strip("'")
+            os.environ.setdefault(key, value)
+
+
+load_local_env()
+
 DEFAULT_MODEL = os.environ.get("OPENAI_TRANSCRIBE_MODEL", "whisper-1")
 DEFAULT_LANGUAGE = os.environ.get("OPENAI_TRANSCRIBE_LANGUAGE", "el")
 

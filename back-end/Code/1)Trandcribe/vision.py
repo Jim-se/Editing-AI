@@ -9,11 +9,35 @@ import httpx
 import os
 import mimetypes
 
-# --- CONFIGURATION ---
-API_KEY = "AIzaSyCqsi3k6DL-TE7C44C6scPkZ40OW2oECTo"
-client = genai.Client(api_key=API_KEY)
+
+def load_local_env():
+    project_root = Path(__file__).resolve().parents[3]
+    for candidate in (project_root / ".env.local", project_root / ".env"):
+        if not candidate.exists():
+            continue
+        for raw_line in candidate.read_text(encoding="utf-8").splitlines():
+            line = raw_line.strip()
+            if not line or line.startswith("#") or "=" not in line:
+                continue
+            key, value = line.split("=", 1)
+            key = key.replace("export ", "", 1).strip()
+            value = value.strip().strip('"').strip("'")
+            os.environ.setdefault(key, value)
+
+
+def get_required_api_key():
+    api_key = os.environ.get("GEMINI_API_KEY")
+    if not api_key:
+        raise RuntimeError("GEMINI_API_KEY is not set. Add it to .env.local or your shell environment before running this script.")
+    return api_key
+
+
+load_local_env()
+
 
 def get_visual_analysis(video_path, metadata_dir):
+    api_key = get_required_api_key()
+    client = genai.Client(api_key=api_key)
     video_file = Path(video_path)
     print(f"👁️ Analyzing Visuals: {video_file.name}")
 
@@ -45,7 +69,7 @@ def get_visual_analysis(video_path, metadata_dir):
         if not mime_type: mime_type = "video/mp4"
 
         # 1. Start Resumable Session
-        url = f"https://generativelanguage.googleapis.com/upload/v1beta/files?key={API_KEY}"
+        url = f"https://generativelanguage.googleapis.com/upload/v1beta/files?key={api_key}"
         headers = {
             "X-Goog-Upload-Protocol": "resumable",
             "X-Goog-Upload-Command": "start",
